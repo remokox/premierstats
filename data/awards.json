@@ -1,0 +1,2861 @@
+{
+ "note": "Hand-made award content from the old site (S2-S4). Edit here; the site reads it as is.",
+ "boosters": [
+  {
+   "name": "Top of scoreboard",
+   "icon": "topscoreboard.png",
+   "tip": "The player ends at the top of the scoreboard on a map based on kills, then assists, and then deaths."
+  },
+  {
+   "name": "Carry",
+   "icon": "carry.png",
+   "tip": "The player gets 20 or more kills on a map."
+  },
+  {
+   "name": "Quad",
+   "icon": "quad.png",
+   "tip": "The player makes a quad kill."
+  },
+  {
+   "name": "Best pistol round",
+   "icon": "bestpistolround.png",
+   "tip": "Player is best in any pistol round based on kills, then assists, then deaths."
+  },
+  {
+   "name": "Clutch",
+   "icon": "clutch.png",
+   "tip": "Player makes a 1on2, 1on3, 1on4 or 1on5 clutch."
+  },
+  {
+   "name": "Mister consistent",
+   "icon": "mrconsistent.png",
+   "tip": "The player gets KAST above 85% on a map."
+  },
+  {
+   "name": "Avenger",
+   "icon": "avenger.png",
+   "tip": "Player gets 4 or more trade kills on a map."
+  },
+  {
+   "name": "Aim bot",
+   "icon": "hsmachine.png",
+   "tip": "The player gets the highest headshot percentage on a map."
+  },
+  {
+   "name": "Farmer",
+   "icon": "farmer.png",
+   "tip": "The player makes 3 or more SMG kills on a map."
+  },
+  {
+   "name": "Bottom of scoreboard",
+   "icon": "bottomscoreboard.png",
+   "tip": "The player ends at the bottom of the scoreboard on a map based on kills, then assists, and then deaths."
+  },
+  {
+   "name": "Cannon fodder",
+   "icon": "cannonfodder.png",
+   "tip": "The player survives 5 rounds or fewer on a map."
+  },
+  {
+   "name": "Bait",
+   "icon": "bait.png",
+   "tip": "Player is traded 4 times or more on a map."
+  },
+  {
+   "name": "Assist",
+   "icon": "assist.png",
+   "tip": "The player gets 4 or more damage assists on a map."
+  },
+  {
+   "name": "Flash",
+   "icon": "flash.png",
+   "tip": "The player gets 2 or more flash assists on a map."
+  },
+  {
+   "name": "Saver",
+   "icon": "saver.png",
+   "tip": "The player survives 1 or more lost rounds on a map."
+  },
+  {
+   "name": "Rambo",
+   "icon": "rambo.png",
+   "tip": "The player makes a knife, zeus or shotgun kill."
+  },
+  {
+   "name": "Kobe",
+   "icon": "kobe.png",
+   "tip": "The player gets 1 or more grenade kills on a map."
+  }
+ ],
+ "seasons": {
+  "S1": {
+   "radarMin": 30,
+   "boostersMin": 25,
+   "players": {
+    "remo": {
+     "bestPistol": 178,
+     "title": "The First Pick",
+     "summary": "Season 1 is the longest season in the data, and Remo played more of it than anyone (290 of the team's 370 matches), so nothing in his line leans on a small sample. He finishes first in rating (1.21), K/D (1.38), ADR (98.4), KAST and multikill rate, and he's the top-rated regular on six of the eight maps in the pool, counting players with five or more games on a map. The margin is narrower than it would become later, though. Ołmi sits at 1.15 and edges him on Nuke, which makes S1 Remo a leader rather than a runaway. What sets this season apart is the AWP. Nearly a quarter of his kills come through the scope (24%, against a team average of 8.5%), 1,484 sniper kills in all, and his sniper kills per round are more than double anyone else's. On Mirage, Anubis and Overpass the share climbs to around a third. Put a rifle in his hands on Nuke, where only 7% of his kills are scoped, and he still rates 1.23, so the AWP was a choice rather than a crutch. He also starts more fights than anyone. He takes the opening duel in 29% of his rounds, the most on the roster, wins 62% of them, also the best, and gets nearly twice as many opening kills per round as the next regular. The rest of the round is often his too: 17 aces, 128 quad kills and 175 clutches won, the most on the team, including thirteen 1v3s, six 1v4s and a 1v5 on Nuke. The gaps are the ones you'd expect from the player a team runs through. He's last in support rounds and near the bottom for assists, trades and utility damage (44 per game against a team average of 74), and his 41.8% headshot rate is 11th of 13; the AWP doesn't need the head. One number is less flattering: when he wins the opening duel, the team takes the round 68% of the time, 10th on the roster. His first picks come often, but they convert less reliably than some of his teammates'. The record backs him up more than in later seasons. His teams went 147–128–15, the second-best win rate among the regulars, with a 42–25 run on Mirage. Dust II (4–11) and Inferno (16–23) are the exceptions, and he rated 1.17 and 1.20 on them, so those losses weren't on him. He cleared a 1.00 rating in 236 of his 290 maps, and climbed from 8,600 Premier to a peak of 19,999, one point short of 20,000. Every later season would be measured against this one.",
+     "notable": [
+      {
+       "label": "Rating 3.0",
+       "metric": "rating30",
+       "map": null
+      },
+      {
+       "label": "Sniper kills per round",
+       "metric": "sniperKillsRound",
+       "map": null
+      },
+      {
+       "label": "Opening kills per round",
+       "metric": "openingKillsRound",
+       "map": null
+      },
+      {
+       "label": "Opening success %",
+       "metric": "openingSuccess",
+       "map": null
+      },
+      {
+       "label": "Multikill rate",
+       "metric": "multikillRate",
+       "map": null
+      },
+      {
+       "label": "Clutches won",
+       "metric": "clutchesWon",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "metric": "kast",
+       "map": null
+      },
+      {
+       "label": "Maps with 1+ rating%",
+       "metric": "mapsPlusRating",
+       "map": null
+      }
+     ]
+    },
+    "nefik": {
+     "bestPistol": 129,
+     "title": "Off the Grid",
+     "summary": "Nefik's Season 1 has the most consistent shape on the team. He's third in rating (1.05), K/D (1.08), ADR (83.8) and multikill rate, behind Remo and Ołmi in each, and third in FIREPOWER. Over 230 matches, the third-most on the roster, that's a fixed place in the order rather than a hot streak. He's also the team's second AWP. 13% of his kills come through the scope, second only to Remo, and on Dust II (31%) and Nuke (25%) the share is higher still. That feeds the OPENING composite, where he's second: the second-most opening kills per round, a 53% success rate in those duels (third), and when he gets the first kill the team wins the round 73% of the time, third-best on the roster. The other half of the profile is how alone he plays. He's last on the team in entrying, trading, trade kills and assisted kills, and his own deaths are traded less often than almost anyone's (12th). It reads like a player working the edges of the map, away from where the rest of the team is fighting. That explains both the low team-play numbers and the high ones late in rounds: 116 clutches won (third), the third-highest last-alive rate, three 1v4s, and two 1v5s, both on Inferno, making him the only player with more than one all season. The cost shows up in the support columns. He's ninth in enemies flashed and 11th in support rounds, and his utility damage sits right on the team average, so the round-to-round help comes from elsewhere. Four aces over 230 games is also low for someone this high in firepower; his multikills come as doubles and triples rather than full rounds. His teams went 114–106–10, fifth by win rate. He has the best Vertigo rating of anyone who played it more than once (1.13, though over only nine games) and is second on Overpass (1.12). He peaked at 19,666 Premier and finished the season on 15,466. A steady third, a second AWP, and the player most likely to be found somewhere nobody else is.",
+     "notable": [
+      {
+       "label": "Rating 3.0",
+       "metric": "rating30",
+       "map": null
+      },
+      {
+       "label": "Sniper kills per round",
+       "metric": "sniperKillsRound",
+       "map": null
+      },
+      {
+       "label": "Opening kills per round",
+       "metric": "openingKillsRound",
+       "map": null
+      },
+      {
+       "label": "First kill in won rounds%",
+       "metric": "firstKillWonRounds",
+       "map": null
+      },
+      {
+       "label": "Clutches won",
+       "metric": "clutchesWon",
+       "map": null
+      },
+      {
+       "label": "Last alive%",
+       "metric": "lastAlive",
+       "map": null
+      },
+      {
+       "label": "Vertigo rating",
+       "metric": "rating30",
+       "map": "Vertigo"
+      },
+      {
+       "label": "Overpass rating",
+       "metric": "rating30",
+       "map": "Overpass"
+      }
+     ]
+    },
+    "ołmi": {
+     "bestPistol": 119,
+     "title": "The Headhunter",
+     "summary": "Ołmi is Season 1's clear number two. He's second to Remo in rating (1.15), K/D (1.27), ADR (90.9), KAST, multikill rate and FIREPOWER, and he cleared a 1.00 rating in 165 of 214 matches (77%), also second. On one map he's ahead of everyone. On Nuke he rates 1.24, finished 34 of 38 games above 1.00 and landed 58% of his kills with headshots. The headshots are the signature. His 54.7% is the best on the roster, and he gets there almost entirely with rifles: only 4% of his kills come through a scope, 11th of 13. He also takes whole rounds by himself more often than anyone. His 16 aces are one fewer than Remo's in 76 fewer games, the most per game on the team, and he adds 70 quad kills and a 1v5 on Mirage. What's unusual is when he fights. He takes the opening duel less often than anyone on the roster (15% of his rounds) and dies first the least, at 0.065 opening deaths per round, the best mark by a distance. When he does go first, he wins 56% of the time, second only to Remo. Most of his work comes right after the opening exchange. His 763 trades against 471 times traded give him the best trade ratio on the team (1.62; Pelczar is next at 1.28), and 18% of his kills are trades, third-highest. The support side is thinner. He's 12th in support rounds and 10th in assists and in utility damage per game, though his flashes do land: 103 flash assists, second only to Badum. And when he gets the opening kill, the team wins the round only 66% of the time, 11th of 13. His teams went 108–96–10, the third-best win rate among the regulars, with an 18–9 record on Ancient. He started on 7,650 Premier, peaked at 19,916, 84 short of 20,000, and finished on 15,235. A second star who let the round open before taking it apart.",
+     "notable": [
+      {
+       "label": "Rating 3.0",
+       "metric": "rating30",
+       "map": null
+      },
+      {
+       "label": "HS%",
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Fewest opening deaths per round",
+       "metric": "openingDeathsRound",
+       "map": null
+      },
+      {
+       "label": "Trader",
+       "metric": "tradeRatio",
+       "map": null
+      },
+      {
+       "label": "Nuke rating",
+       "metric": "rating30",
+       "map": "Nuke"
+      },
+      {
+       "label": "K/D",
+       "metric": "kd",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "metric": "kast",
+       "map": null
+      },
+      {
+       "label": "Maps with 1+ rating%",
+       "metric": "mapsPlusRating",
+       "map": null
+      }
+     ]
+    },
+    "badum": {
+     "bestPistol": 117,
+     "title": "Hard to Kill",
+     "summary": "Badum played 253 of S1's 370 matches, second only to Remo, and the defining trait of all that volume is that he's hard to kill. He has the fewest deaths per round on the roster (0.70) and the best survival rate, and he stays alive longer per round than anyone except Pelczar, who played only 35 games. He's also the second-most likely player to be the last one standing. That staying power turns into late rounds: 142 clutches won, second only to Remo, including thirteen 1v3s, a 1v4 and a 1v5 on Anubis. The second thread is utility. He has the most flash assists on the team (146; Ołmi is next with 103), the third-best UTILITY composite and the third-most utility kills per round. On Inferno he throws 163 utility damage per game, more than double the roster's season average of 74. His 51.2% headshot rate is third on the team, behind only Ołmi and Jano. Around those two strengths the profile sits almost exactly in the middle. He's fifth or sixth in rating (1.03), K/D (1.04), how often he takes the first duel, and every attacking composite: firepower, entrying, trading, opening and sniping. That's a description rather than a criticism. He does a bit of everything at a steady, slightly-above-average level, and the AWP comes out on Dust II (22% of his kills) and Anubis (17%) without ever becoming his main weapon. Dust II is also where he stands out most against the field, with a 1.09 rating second only to Remo. The weak spot is the ceiling. Five aces and 38 quad kills over 253 games is modest next to the top three, and his ADR (77) is seventh. His teams went 117–126–10, eighth of 13 by win rate, including 12–24 on Inferno, the map where his utility output peaked and the results didn't follow. When he died first, though, the team traded him back 23% of the time, the second-best mark on the roster, so his early deaths were rarely wasted. He started the season at 5,100 Premier and peaked at 19,840, the biggest climb on the team (+14,700). Over 253 matches none of this is a fluke: a survivor who keeps the flashes coming and is still around when the round needs closing.",
+     "notable": [
+      {
+       "label": "Fewest deaths per round",
+       "metric": "dpr",
+       "map": null
+      },
+      {
+       "label": "Survival rate",
+       "metric": "survivalRate",
+       "map": null
+      },
+      {
+       "label": "Clutches won",
+       "metric": "clutchesWon",
+       "map": null
+      },
+      {
+       "label": "Last alive%",
+       "metric": "lastAlive",
+       "map": null
+      },
+      {
+       "label": "UTILITY score",
+       "metric": "utilityScore",
+       "map": null
+      },
+      {
+       "label": "HS%",
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Opening deaths traded%",
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "Time alive per round",
+       "metric": "timeAliveRound",
+       "map": null
+      }
+     ]
+    },
+    "krakers": {
+     "bestPistol": 45,
+     "title": "The Unsung",
+     "summary": "Krakers' Season 1 line is the hardest on the roster to read at face value. He's last of the 13 regulars in rating (0.71), K/D (0.51), ADR (52), KAST, headshot rate, multikill rate and survival, and he cleared a 1.00 rating in only 11 of his 190 matches. Unlike in Season 2, the record doesn't come to the rescue either: his teams went 75–106–9, the lowest win rate among the regulars. There's no dressing those numbers up, and this write-up won't try. What they leave out is the role he played. Nobody spent more of his rounds in a support role (28%). He's second on the team in the TRADING composite, in trade kills (19% of his kills) and in assisted kills (35% come off a teammate's damage), and third in the ENTRYING composite and in assists per round. He was usually in the first contact, or right behind it. The utility tells the same story. He threw 102 utility damage per game, the most of the six high-volume regulars, and on Inferno that rose to 165, second only to Pelczar's 249 over four games and just ahead of Badum's 163. His utility kills per 100 rounds rank fourth. And his 127 damage per kill, the highest on the roster, shows where much of his damage went: into enemies someone else finished. The limits are real, though. He dies first more often than anyone except one teammate, but wins only a third of his opening duels, and when he does get the first kill, the team wins the round 64% of the time, 12th of 13. One ace and five quad kills over 190 games is the shortest highlight reel of any volume regular. And Inferno, where his utility peaked, is also where the record was worst: 8–25. He started the season on 4,076 Premier, the lowest starting point on the roster, and climbed to a peak of 17,017. The scoreboard was never going to show his value, and this season the results didn't either. But nobody on the roster did more of the work that sets everyone else up.",
+     "notable": [
+      {
+       "label": "Support rounds%",
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Damage per kill",
+       "metric": "damagePerKill",
+       "map": null
+      },
+      {
+       "label": "Inferno utility damage per game",
+       "metric": "utilDamageGame",
+       "map": "Inferno"
+      },
+      {
+       "label": "TRADING score",
+       "metric": "tradingScore",
+       "map": null
+      },
+      {
+       "label": "Trade kills%",
+       "metric": "tradeKillsPct",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "metric": "assistedKills",
+       "map": null
+      },
+      {
+       "label": "ENTRYING score",
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "Utility damage per game",
+       "metric": "utilDamageGame",
+       "map": null
+      }
+     ]
+    },
+    "dauer": {
+     "bestPistol": 42,
+     "title": "The Sure Thing",
+     "summary": "Dauer's Season 1 is quiet on the scoreboard and very efficient underneath it. Over 92 matches he's seventh in rating (0.99) and K/D (0.96), and fifth in ADR (79.4), multikill rate and FIREPOWER: a solid line without a headline number. His teams went 42–44–6, a win rate exactly on the roster average. The headline is what happens after he shoots first. He doesn't take many opening duels (16.5% of his rounds, 11th), but when he wins one, the team goes on to win the round 76% of the time, the best conversion on the roster. He also rarely dies first: 0.085 opening deaths per round, third-fewest, behind only Ołmi and Jano. He picks his fights, and the team cashes them in. Behind the opening, he plays a team game. He's third in the TRADING composite, third in assisted kills (34% of his kills come off a teammate's damage) and fourth in trade kills, and a fifth of his own opening deaths were traded back. In the duels that are his alone, he holds up too: he won 55% of his 1v1s, third on the team, and closed four 1v3s. Nuke was his map. He rated 1.11 there, fourth among the regulars, cleared a 1.00 rating in 10 of 16 games, and his teams went 11–4, a 73% win rate second only to Jano, who played eight games there. Ancient (7–4, 1.03) went well too. Inferno was the opposite: 3–8 with a 0.89 rating. He started the season on 11,634 Premier, the third-highest starting point among the regulars, peaked at 17,891 and finished on 12,974. Not the loudest season on the roster, but few players made the team's first kills count for more.",
+     "notable": [
+      {
+       "label": "Win% after opening",
+       "metric": "winAfterOpening",
+       "map": null
+      },
+      {
+       "label": "Nuke win rate",
+       "metric": "winRate",
+       "map": "Nuke"
+      },
+      {
+       "label": "TRADING score",
+       "metric": "tradingScore",
+       "map": null
+      },
+      {
+       "label": "1v1 win%",
+       "metric": "oneVoneWin",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "metric": "assistedKills",
+       "map": null
+      },
+      {
+       "label": "Fewest opening deaths per round",
+       "metric": "openingDeathsRound",
+       "map": null
+      },
+      {
+       "label": "Nuke rating",
+       "metric": "rating30",
+       "map": "Nuke"
+      },
+      {
+       "label": "Trade kills%",
+       "metric": "tradeKillsPct",
+       "map": null
+      }
+     ]
+    },
+    "vulpes": {
+     "bestPistol": 38,
+     "title": "The Point Man",
+     "summary": "Vulpes was Season 1's entry fragger, and the numbers say so plainly. He's first on the roster in the ENTRYING composite, takes the opening duel in 23% of his rounds (second only to Remo), and dies first more often than anyone, at 0.143 opening deaths per round. On Inferno the role is at its sharpest: an ENTRYING score of 97, and the most support rounds of anyone on the map. The job only works if someone follows, and with him they usually did. 18.7% of his deaths were traded, the best on the roster, and he leads the team in assists per round (0.24). His 124 damage per kill, second only to Krakers, makes the same point from the other side: much of his damage goes into fights his teammates finish. That role is also why the individual line is thin. He's 10th in rating (0.82) and K/D (0.66), last in deaths per round and in time alive per round, and the least likely player on the team to be the last one standing, which leaves his CLUTCHING composite last as well. He wins 38% of the opening duels he takes (10th), so most of his first contacts end with him giving his life for information rather than taking a kill. The AWP barely features: 3% of his kills, 12th of 13. His teams went 65–84–7, 11th by win rate, and no map stands out either way: he rated between 0.76 (Mirage) and 0.87 (Overpass) everywhere. One ace and eleven quad kills over 156 games fits a player who is rarely alive long enough for a big round. He started on 6,900 Premier, peaked at 17,336 and ended on 14,129. It was the first season of what became his trademark: first through the door, and usually traded when he went down.",
+     "notable": [
+      {
+       "label": "ENTRYING score",
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "Traded deaths%",
+       "metric": "tradedDeaths",
+       "map": null
+      },
+      {
+       "label": "Assists per round",
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "ENTRYING on Inferno",
+       "metric": "entryingScore",
+       "map": "Inferno"
+      },
+      {
+       "label": "Inferno support rounds%",
+       "metric": "supportRounds",
+       "map": "Inferno"
+      },
+      {
+       "label": "Opening attempts%",
+       "metric": "openingAttempts",
+       "map": null
+      },
+      {
+       "label": "Damage per kill",
+       "metric": "damagePerKill",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "metric": "supportRounds",
+       "map": null
+      }
+     ]
+    },
+    "kapi": {
+     "bestPistol": 36,
+     "title": "The Middle Child",
+     "summary": "Kapi's Season 1 comes down to one number: eighth. Over 99 matches he's eighth of 13 regulars in rating (0.93), K/D (0.86), ADR (73.7), KAST, multikill rate and games rated 1.00+, and in the FIREPOWER, ENTRYING and OPENING composites. His ADR and assists per round sit almost exactly on the team average. It's a true middle-of-the-roster season. The exception is utility, and it's a big one. He threw 27 utility damage per game, the least on the team and barely a third of the roster average of 74. He's last in utility kills and tenth in enemies flashed, with 11 flash assists across the whole season, and his UTILITY composite of 23 is last by a wide margin. Whatever he did in a round, he did with a gun. The gun had one weak spot: 1v1s. He won 37% of them, 12th of 13, and his CLUTCHING composite is 11th. He has no aces in 99 matches, though his 13 quad kills are the seventh-most on the team, ahead of Vulpes's 11 in 57 more games. Where he played well, the side won. His teams went 14–8 on Mirage, the best win rate on the map of anyone with real volume, and 10–6 on Nuke. Inferno was the other extreme: 3–11, despite a 0.93 rating there that ranks sixth on the map. All four of his games on Anubis were losses. Overall the record was 44–53–2, tenth by win rate. He started the season on 5,100 Premier, peaked at 15,909 and finished on 12,519. By Season 4 he'd be The Careful Aggressor. In Season 1 he's the steady middle of the order, all aim and almost no grenades.",
+     "notable": [
+      {
+       "label": "Mirage win rate",
+       "metric": "winRate",
+       "map": "Mirage"
+      },
+      {
+       "label": "Assists per round",
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "Saves per lost round",
+       "metric": "savesPerLoss",
+       "map": null
+      },
+      {
+       "label": "Inferno rating",
+       "metric": "rating30",
+       "map": "Inferno"
+      },
+      {
+       "label": "Ancient rating",
+       "metric": "rating30",
+       "map": "Ancient"
+      },
+      {
+       "label": "Nuke win rate",
+       "metric": "winRate",
+       "map": "Nuke"
+      },
+      {
+       "label": "Sniper kills per round",
+       "metric": "sniperKillsRound",
+       "map": null
+      },
+      {
+       "label": "Opening deaths traded%",
+       "metric": "openingDeathsTraded",
+       "map": null
+      }
+     ]
+    },
+    "jano": {
+     "bestPistol": 35,
+     "title": "Ice in the Veins",
+     "summary": "Jano played 72 of Season 1's matches, fewer than the core six, but over that sample he has the season's best clutch profile and its best utility. He's first on the roster in the CLUTCHING composite: the most clutch points per round, the best 1v1 win rate (62%), and the highest share of rounds in which he's the last player alive (16.7%). That adds up to 47 clutches won, including five 1v3s and a 1v4. He's also first in the UTILITY composite, level with Pelczar. He has the most utility kills per 100 rounds on the team (1.24), throws 104 utility damage per game, second only to Pelczar over 35 games, and blinds 7.0 enemies a game, also second. On Anubis his utility damage rose to 125 per game. Around those two, the shooting line is strong. He's fourth in rating (1.03), K/D (1.06), ADR (79.9) and multikill rate, second in headshot rate (53%), and third in games rated 1.00+ (60%). He rarely dies first (0.084 opening deaths per round, second only to Ołmi), and when he gets the opening kill, the team wins the round 75% of the time, second only to Dauer. He picks up the AWP more than most, too: 12% of his kills, third on the roster. The trade-off is that he isn't a support player. He's 11th in assists per round, 10th in support rounds and ninth in both the ENTRYING and TRADING composites, and when he dies first he's rarely traded (11th). His teams went 35–32–5, the fourth-best win rate, and 9–3 on Anubis, the best on the map. On Nuke he rated 1.17 and cleared 1.00 in seven of eight games, while Inferno (3–8, 0.87) was his one poor map. He started on 9,891 Premier, peaked at 19,056 and finished on 17,803, the highest end-of-season rank of any regular. In a part-time season, he's the player you'd most want left alive at the end of a round.",
+     "notable": [
+      {
+       "label": "Clutch points per round",
+       "metric": "clutchPtsRound",
+       "map": null
+      },
+      {
+       "label": "UTILITY score",
+       "metric": "utilityScore",
+       "map": null
+      },
+      {
+       "label": "Utility kills per 100 rounds",
+       "metric": "utilKills100",
+       "map": null
+      },
+      {
+       "label": "1v1 win%",
+       "metric": "oneVoneWin",
+       "map": null
+      },
+      {
+       "label": "Last alive%",
+       "metric": "lastAlive",
+       "map": null
+      },
+      {
+       "label": "Anubis win rate",
+       "metric": "winRate",
+       "map": "Anubis"
+      },
+      {
+       "label": "HS%",
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Nuke rating",
+       "metric": "rating30",
+       "map": "Nuke"
+      }
+     ]
+    },
+    "mingdon": {
+     "bestPistol": 28,
+     "title": "The Tripwire",
+     "summary": "Mingdon played 63 matches in Season 1, and the clearest thing in his line is what happened after he died first. 28% of his opening deaths were traded straight back, the best mark on the roster by a distance (Badum is next at 23%). He didn't die first often, either: 0.090 opening deaths per round, fourth-fewest. When he went down early, it was in a spot the team could punish. That fits the rest of his role. He's fifth in the ENTRYING composite and in support rounds (24%), and on Nuke his 30% support-round share is the highest of anyone on the map. On Anubis his ENTRYING score of 76 is second on the map. The individual numbers are modest. He's ninth in rating (0.85) and K/D (0.73), tenth in ADR (62), and cleared a 1.00 rating in 12 of 63 games. Utility is a gap: 32 damage per game (12th), 1.5 enemies flashed per game (12th) and six flash assists all season. He rarely picks up the AWP, either: 2% of his kills, the fewest on the team. One quad kill and no aces over 63 games is a short highlight reel. The results were better than the line. His teams went 31–31–1, sixth by win rate and just above the roster average, with 7–3 on Nuke and 3–1 on Vertigo. Inferno was the weak map: 2–6 with a 0.75 rating. The best part of his season is the rank. He started on 4,194 Premier, one of the two lowest starting points on the roster, and climbed to 15,993, and that peak is where he finished. He's the only regular who ended Season 1 on his best rank.",
+     "notable": [
+      {
+       "label": "Opening deaths traded%",
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "Nuke support rounds%",
+       "metric": "supportRounds",
+       "map": "Nuke"
+      },
+      {
+       "label": "ENTRYING on Anubis",
+       "metric": "entryingScore",
+       "map": "Anubis"
+      },
+      {
+       "label": "Nuke win rate",
+       "metric": "winRate",
+       "map": "Nuke"
+      },
+      {
+       "label": "Fewest opening deaths per round",
+       "metric": "openingDeathsRound",
+       "map": null
+      },
+      {
+       "label": "ENTRYING score",
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "1v1 win%",
+       "metric": "oneVoneWin",
+       "map": null
+      }
+     ]
+    },
+    "olek": {
+     "bestPistol": 21,
+     "title": "Right Behind You",
+     "summary": "Olek played 62 matches in Season 1, and his job is spelled out in the trading columns. He's first on the roster in the TRADING composite, first in trade kills (22% of his kills avenge a teammate) and first in assisted kills (37% come off someone else's damage). He's also second in ENTRYING, assists per round, support rounds and traded deaths. Wherever the first fight of the round was, he was right next to it. Anubis is where that shows most clearly: his ENTRYING score of 83 there is the highest of anyone on the map, and he threw 123 utility damage per game on it. His utility is uneven, though: he flashed fewer enemies than anyone on the team, under one per game, with four flash assists all season. The cost of the role is in the individual line. He's 12th in rating (0.79) and K/D (0.63), 11th in ADR (62), and cleared a 1.00 rating in 8 of 62 games. His OPENING composite is last, and when he got the first kill, the team won the round only 62% of the time, also last. He isn't the player who decides rounds on his own, though he still found two aces in 62 games. His teams went 28–32–2, ninth by win rate, with 10–9 on Mirage and 4–2 on Ancient. Inferno (4–6, 0.73) was his weakest map. He started the season on 13,590 Premier, the second-highest starting point on the roster, and peaked at 16,658. He finished on 16,166, the second-highest end-of-season rank of any regular, behind only Jano. The rating says one thing and the rank another, and the trading columns explain the gap: he made his teammates' rounds better more often than his own.",
+     "notable": [
+      {
+       "label": "TRADING score",
+       "metric": "tradingScore",
+       "map": null
+      },
+      {
+       "label": "Trade kills%",
+       "metric": "tradeKillsPct",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "metric": "assistedKills",
+       "map": null
+      },
+      {
+       "label": "ENTRYING on Anubis",
+       "metric": "entryingScore",
+       "map": "Anubis"
+      },
+      {
+       "label": "Assists per round",
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "ENTRYING score",
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Traded deaths%",
+       "metric": "tradedDeaths",
+       "map": null
+      }
+     ]
+    },
+    "penczy": {
+     "bestPistol": 14,
+     "summary": "This rests on a small sample (23 games, two short of the cut-off for a title), so read it as an early sketch rather than a verdict. It's an encouraging one, though. If the sample held, he'd rank third on the roster in rating (1.05) and ADR (85), fourth in K/D and KAST, and first in both utility damage per game (134) and time alive per round. The gap is team play: he'd sit near the bottom in trading and entrying, and his opening deaths were rarely traded. His teams went 10–10–3, and he finished on 16,537 Premier. A strong part-time season that came up just short of the games needed for a title.",
+     "notable": [
+      {
+       "label": "Utility damage per game",
+       "metric": "utilDamageGame",
+       "map": null
+      },
+      {
+       "label": "Time alive per round",
+       "metric": "timeAliveRound",
+       "map": null
+      },
+      {
+       "label": "Rating 3.0",
+       "metric": "rating30",
+       "map": null
+      },
+      {
+       "label": "ADR",
+       "metric": "adr",
+       "map": null
+      },
+      {
+       "label": "Mirage rating",
+       "metric": "rating30",
+       "map": "Mirage"
+      },
+      {
+       "label": "K/D",
+       "metric": "kd",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "metric": "kast",
+       "map": null
+      },
+      {
+       "label": "Maps with 1+ rating%",
+       "metric": "mapsPlusRating",
+       "map": null
+      }
+     ]
+    },
+    "pelczar": {
+     "bestPistol": 13,
+     "title": "The Grenadier",
+     "summary": "Pelczar played 35 matches in Season 1, the second-smallest sample among the regulars, so every number here comes with that caveat. Within it, though, two things stand out. His teams won more often than anyone else's (17–13–5, a 57% win rate, first on the roster), and he was the season's best utility player. The utility numbers are the more reliable of the two, because they stack up game after game. He's first in the UTILITY composite (level with Jano), first in utility damage per game at 128, well clear of Jano's 104, first in enemies flashed per game (7.7), and second in utility kills. On Inferno he averaged 249 utility damage over four games, and 175 on Anubis. He also stayed alive: 71.9 seconds per round, the longest on the team, with the fourth-fewest deaths per round. When he did fight early, he was effective. He's third in opening kills per round and in how often he takes the first duel, and when he got the first kill, the team won the round 71% of the time (fifth). The weak spot is the solo duel. He won 5 of his 31 1v1s (35%), last on the team, and his ENTRYING and TRADING composites are near the bottom. When he died first, he was the least likely player on the roster to be traded back. His rating (0.99) and K/D (1.01) both sit sixth, right in the middle. Mirage was his best record: 6–1 with a tie, the best win rate on the map, though over eight games. He started the season on 5,837 Premier, peaked at 15,362 and finished on 12,370. A short season that made the most of its grenades, and whose sides kept winning.",
+     "notable": [
+      {
+       "label": "Win rate",
+       "metric": "winRate",
+       "map": null
+      },
+      {
+       "label": "UTILITY score",
+       "metric": "utilityScore",
+       "map": null
+      },
+      {
+       "label": "Utility damage per game",
+       "metric": "utilDamageGame",
+       "map": null
+      },
+      {
+       "label": "Enemies flashed per game",
+       "metric": "enemiesFlashedG",
+       "map": null
+      },
+      {
+       "label": "Time alive per round",
+       "metric": "timeAliveRound",
+       "map": null
+      },
+      {
+       "label": "Mirage win rate",
+       "metric": "winRate",
+       "map": "Mirage"
+      },
+      {
+       "label": "Utility kills per 100 rounds",
+       "metric": "utilKills100",
+       "map": null
+      },
+      {
+       "label": "Opening kills per round",
+       "metric": "openingKillsRound",
+       "map": null
+      }
+     ]
+    },
+    "winiar": {
+     "bestPistol": 11,
+     "title": "The Fourth Wall",
+     "summary": "Winiar played 30 matches in Season 1, the smallest sample of any regular, and it was a hard season on the scoreboard. He's 11th in rating (0.79) and K/D (0.63), 12th in ADR (59), and he's the only regular who never cleared a 1.00 rating: zero from 30. His teams went 13–17, 12th by win rate. Thirty games is too few to say much about where he'd settle over a longer season, but it's what Season 1 recorded. The team-play columns tell a different story. He's fourth on the roster in the ENTRYING composite, support rounds, assists per round, assisted kills and traded deaths, and third in opening deaths traded: when he died first, 22% of the time a teammate got the kill back. He played near the front, close to the rest of the team, and his 121 damage per kill, fourth-highest, says a fair share of his damage went into kills others finished. When he did get the first kill, the team won the round 71% of the time, fourth on the roster. The trouble was getting it: he won 31% of his opening duels, the lowest on the team, and had the fewest opening kills per round. His headshot rate (48.9%) is a solid fifth, and he found one ace in 30 games, a higher rate than most of the roster. Anubis went best (4–2, the second-best win rate on the map), and Inferno worst (0–3, though over only three games). His rank was the steadiest on the team. He started on 13,608 Premier, the highest starting point of any regular, and never moved far from it: a peak of 14,604 and a finish of 14,066. A short season that sat at the front of the fights, closer to the team than to the top of the scoreboard.",
+     "notable": [
+      {
+       "label": "Opening deaths traded%",
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "Anubis win rate",
+       "metric": "winRate",
+       "map": "Anubis"
+      },
+      {
+       "label": "ENTRYING score",
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Assists per round",
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "metric": "assistedKills",
+       "map": null
+      },
+      {
+       "label": "Traded deaths%",
+       "metric": "tradedDeaths",
+       "map": null
+      },
+      {
+       "label": "Win% after opening",
+       "metric": "winAfterOpening",
+       "map": null
+      }
+     ]
+    },
+    "torrek": {
+     "bestPistol": 7,
+     "summary": "This rests on a very small sample (9 games), so it's a sketch and nothing more. It's the same shape as his Season 2 and 3 profiles: a careful, trade-first rifler. If the sample held, he'd rank first in survival rate, in fewest opening deaths and in opening-duel success (62.5%), though he takes the opening duel less often than anyone. He'd also be second in headshot rate (54%), trade-kill share and last-alive rate, and third in KAST and the TRADING composite. His 1.03 rating would sit fifth, and his teams went 5–4. The gaps are utility and 1v1s, where he lost all five. He finished on 14,166 Premier.",
+     "notable": [
+      {
+       "label": "Survival rate",
+       "metric": "survivalRate",
+       "map": null
+      },
+      {
+       "label": "Opening success %",
+       "metric": "openingSuccess",
+       "map": null
+      },
+      {
+       "label": "Fewest opening deaths per round",
+       "metric": "openingDeathsRound",
+       "map": null
+      },
+      {
+       "label": "HS%",
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Trade kills%",
+       "metric": "tradeKillsPct",
+       "map": null
+      },
+      {
+       "label": "Last alive%",
+       "metric": "lastAlive",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "metric": "kast",
+       "map": null
+      },
+      {
+       "label": "TRADING score",
+       "metric": "tradingScore",
+       "map": null
+      }
+     ]
+    },
+    "marcinek": {
+     "bestPistol": 6,
+     "summary": "This rests on a small sample (15 games), so read it as an early sketch rather than a verdict. The fragging is modest (a 0.83 rating and 0.71 K/D), but there's a careful, team-first thread under it. If the sample held, he'd rank second in fewest opening deaths and in opening deaths traded, second in how often the team won the round after his opening kill (76%), and third in headshot rate (52%) and support rounds. The gap is utility: no utility kills at all. His teams went 5–10. He started the season on 9,999 Premier and finished on 10,000, one point higher, after peaking at 11,939.",
+     "notable": [
+      {
+       "label": "Fewest opening deaths per round",
+       "metric": "openingDeathsRound",
+       "map": null
+      },
+      {
+       "label": "Opening deaths traded%",
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "Win% after opening",
+       "metric": "winAfterOpening",
+       "map": null
+      },
+      {
+       "label": "HS%",
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Saves per lost round",
+       "metric": "savesPerLoss",
+       "map": null
+      },
+      {
+       "label": "Last alive%",
+       "metric": "lastAlive",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "metric": "assistedKills",
+       "map": null
+      }
+     ]
+    },
+    "krisu": {
+     "bestPistol": 2
+    },
+    "nitaszek": {
+     "bestPistol": 1
+    },
+    "stachu": {
+     "bestPistol": 1
+    },
+    "adam": {
+     "bestPistol": 0
+    },
+    "dzokeee": {
+     "bestPistol": 0
+    }
+   },
+   "intro": "Season 1's titles and write-ups were written in December 2026, after the season, from the recorded games and the new rating. Players with fewer than 25 games get a short write-up or a participation trophy."
+  },
+  "S2": {
+   "radarMin": 15,
+   "boostersMin": 16,
+   "players": {
+    "remo": {
+     "title": "One-Man Army",
+     "summary": "Remo leads the S2 roster in rating (1.25), K/D (1.47), ADR (101), KAST and survival, and the size of the gap is the story. The next volume regular, Nefik, sits at 1.08, and Remo’s round swing reads +5.0 against +1.7 for the next-best player. He takes more opening duels than anyone, in a quarter of his rounds, and wins 63% of them, also a team best. The multikill columns are his outright: 10 aces and 56 quad kills, while the other six high-sample players managed 6 aces between them. He closes as well as he opens, with 92 clutches won, 23 more than anyone else, including two 1v4s, at more than double the team’s clutch points per round. The rifle is only half of it. Remo and Nefik split the AWP almost evenly (343 sniper kills to 331), but Remo’s scope work lands on Mirage, where nearly 30% of his kills come through it. Mirage is also where the profile is most reliable: a 1.31 rating, and 1.00+ in all 28 of his maps there. Across the season he cleared 1.00 in 101 of 117 maps, and he’s the highest-rated of the five volume regulars on every map in the pool. The gaps are the usual ones for a player the team runs through: last in support rounds, sixth in assists and utility damage per game, and a 48.5% headshot rate that sits right at the team average. This is volume and damage, not one-tap aim. The record is the hard part. His teams went 53–58–6, fifth of seven by win rate, including 12–14–2 on Mirage and 2–7–1 on Anubis while he rated 1.19. Yet he rated 1.00+ in every one of his 53 wins and in 43 of his 58 losses. Over 117 matches there’s no sample caveat: the wins ran through him, and the losses mostly happened around him.",
+     "notable": [
+      {
+       "label": "Rating 3.0",
+       "oldRank": 1,
+       "metric": "rating30",
+       "map": null
+      },
+      {
+       "label": "K/D",
+       "oldRank": 1,
+       "metric": "kd",
+       "map": null
+      },
+      {
+       "label": "ADR",
+       "oldRank": 1,
+       "metric": "adr",
+       "map": null
+      },
+      {
+       "label": "Multikill rate",
+       "oldRank": 1,
+       "metric": "multikillRate",
+       "map": null
+      },
+      {
+       "label": "Maps with 1+ rating%",
+       "oldRank": 1,
+       "metric": "mapsPlusRating",
+       "map": null
+      },
+      {
+       "label": "Clutch points per round",
+       "oldRank": 1,
+       "metric": "clutchPtsRound",
+       "map": null
+      },
+      {
+       "label": "Opening success %",
+       "oldRank": 1,
+       "metric": "openingSuccess",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "oldRank": 1,
+       "metric": "kast",
+       "map": null
+      }
+     ],
+     "bestPistol": 67,
+     "endRank": null,
+     "peak": 26155
+    },
+    "nefik": {
+     "title": "Two Weapons, One Level",
+     "summary": "Nefik is the S2 roster’s main AWP, and the numbers don’t hedge: the most AWP kills on the team (312), the highest share of kills through the scope (17.4%) and the top SNIPING composite. It’s a map-by-map role, though, not a full-time one. On Train and Dust II more than 43% of his kills come through the scope, and on Nuke 27%. On Inferno, Ancient and Mirage he mostly puts it down and plays as a rifler, with the team-best headshot rate on Inferno (60.9%) and Ancient (59.4%), and 52.1% overall, second on the roster. Switching weapons barely changes his level: he’s the second-best-rated of the five volume regulars on four of the seven maps, and level with Badum on two more. His best trait is what his picks lead to. When Nefik wins the opening duel the team takes the round 71.3% of the time, the best conversion on the roster, and he’s second in aces (3) and quad kills (29). Overall he rates 1.08 with a 1.13 K/D, fourth on the team but second among players with 85+ games, behind only Remo. Dust II is the clearest version of him: a 1.21 rating, 101 ADR, 1.00+ in 11 of 12 maps and an 8–4 record. The weak spots are just as clear. He’s last on the roster in the UTILITY, TRADING and ENTRYING composites, throws about half the team’s average utility damage per game, and posts the fewest assists per round. When he dies, the team trades him back less often than anyone, which is the price of a sniper holding angles alone. Train shows where the AWP stops working: 45% of his kills there come through the scope, yet he rates just 0.93 and the team went 2–6. His teams won 46.6% of his matches, sixth of seven. Over 107 matches this is a proven role, not a streak: a sniper whose picks win rounds, and who gives the team little else.",
+     "notable": [
+      {
+       "label": "HS%",
+       "oldRank": 2,
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "K/D",
+       "oldRank": 3,
+       "metric": "kd",
+       "map": null
+      },
+      {
+       "label": "Sniper kills per round",
+       "oldRank": 1,
+       "metric": "sniperKillsRound",
+       "map": null
+      },
+      {
+       "label": "Multikill rate",
+       "oldRank": 3,
+       "metric": "multikillRate",
+       "map": null
+      },
+      {
+       "label": "Win% after opening",
+       "oldRank": 1,
+       "metric": "winAfterOpening",
+       "map": null
+      },
+      {
+       "label": "Dust II opening kills per round",
+       "oldRank": 1,
+       "metric": "openingKillsRound",
+       "map": "Dust II"
+      },
+      {
+       "label": "Dust II win rate",
+       "oldRank": 1,
+       "metric": "winRate",
+       "map": "Dust II"
+      },
+      {
+       "label": "Trader on Mirage",
+       "oldRank": 1,
+       "metric": "tradeRatio",
+       "map": "Mirage"
+      }
+     ],
+     "bestPistol": 62,
+     "endRank": 21776,
+     "peak": 23206
+    },
+    "badum": {
+     "title": "The Multitool",
+     "summary": "Badum played more S2 matches than anyone (122), and his profile is the widest on the roster. He throws the best flashes by a distance: 88 flash assists, nearly three times the high-sample average and more than Nefik, Vulpes and Krakers combined, along with the top UTILITY composite, the most enemy blind time and the most utility kills (32). He has the best headshot rate on the roster at 54.3%. He’s also the team’s best player on his own: a 60% 1v1 win rate, the longest time alive per round, 69 clutches (second only to Remo), and eight 1v3s, level with Remo for the most. Around that he does the support work. He’s second in the TRADING composite, assisted kills and trade-kill share, and when he dies first the team trades him back 21.9% of the time, the best mark on the roster. What he doesn’t do is start the fight. He takes the opening duel less often than all but one regular and wins barely half of them, and his 1.02 rating and 1.03 K/D sit almost exactly on the team average, fifth of seven. Train and Nuke show the profile at full strength. On Train he rates 1.10 with 20 flash assists in 10 maps, more than the rest of the high-sample group combined there. On Nuke he tops the UTILITY composite and his teams went 14–5. The weak end is Ancient, the only map where he rates clearly below 1.00 (0.97), and a 3–7–1 Anubis. His teams won 49.1% of his matches, fourth of seven. Over 122 matches this is a fully proven profile: not a star, but the player whose flashes, trades and late rounds make the stars’ jobs easier.",
+     "notable": [
+      {
+       "label": "HS%",
+       "oldRank": 1,
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "1v1 win%",
+       "oldRank": 1,
+       "metric": "oneVoneWin",
+       "map": null
+      },
+      {
+       "label": "UTILITY score",
+       "oldRank": 1,
+       "metric": "utilityScore",
+       "map": null
+      },
+      {
+       "label": "Enemies flashed per game",
+       "oldRank": 2,
+       "metric": "enemiesFlashedG",
+       "map": null
+      },
+      {
+       "label": "Opening deaths traded%",
+       "oldRank": 1,
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "TRADING score",
+       "oldRank": 2,
+       "metric": "tradingScore",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "oldRank": 3,
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Time alive per round",
+       "oldRank": 1,
+       "metric": "timeAliveRound",
+       "map": null
+      }
+     ],
+     "bestPistol": 55,
+     "endRank": null,
+     "peak": 20877
+    },
+    "vulpes": {
+     "title": "The Price of Entry",
+     "summary": "Vulpes has the lowest win rate on the S2 roster: his teams went 36–46–3, 43.9%, seventh of seven. His own line is thin too: a 0.84 rating and 0.71 K/D, both sixth, and a 1.00+ rating in just 18 of 85 maps. The title is about what that line pays for. He’s second only to Krakers in the ENTRYING composite, in support rounds (24.6%) and in how often he dies first, which makes him half of the team’s two-man breach. His deaths are rarely wasted. Among the volume regulars no one gets traded more often (17.2% of his deaths), and when he’s the first to fall the team trades him back 20.3% of the time, second only to Badum. Nuke is the cleanest example: the top ENTRYING score on the map, and 29.6% of his opening deaths traded, also a team best there. The cost is that the trading mostly runs one way. He wins just 39% of his opening duels, sixth of seven. He has the lowest trade-kill share on the roster, and he trades a teammate about once for every two times he gets traded himself, the lowest ratio in the group. His kills take the second-most damage to finish (118 per kill), and he’s last in the SNIPING composite and sixth in UTILITY, so his value sits almost entirely in timing and positioning rather than mechanics. Inferno, his most-played map after Mirage, shows the floor: a 0.84 rating and a 6–12 record. Over 85 matches this is an established role, not a slump, but it’s a role that costs him on his own scoreboard, and S2 is the season where the team got the least back for it.",
+     "notable": [
+      {
+       "label": "Support rounds%",
+       "oldRank": 2,
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Assists per round",
+       "oldRank": 3,
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "Traded deaths%",
+       "oldRank": 2,
+       "metric": "tradedDeaths",
+       "map": null
+      },
+      {
+       "label": "ENTRYING score",
+       "oldRank": 2,
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "Opening deaths traded%",
+       "oldRank": 2,
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "Dust II saves per round loss",
+       "oldRank": 1,
+       "metric": "savesPerLoss",
+       "map": "Dust II"
+      },
+      {
+       "label": "Dust II utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": "Dust II"
+      },
+      {
+       "label": "Inferno assisted kills%",
+       "oldRank": 1,
+       "metric": "assistedKills",
+       "map": "Inferno"
+      }
+     ],
+     "bestPistol": 33,
+     "endRank": 13637,
+     "peak": 16877
+    },
+    "krakers": {
+     "title": "The Paradox",
+     "summary": "Krakers finishes S2 at the bottom of nearly every individual column: last in rating (0.75), K/D (0.56), ADR, headshot rate, KAST, survival, and the OPENING and CLUTCHING composites, with a 1.00+ rating in just 8 of 108 maps. And yet his teams went 52–50–6, the best win rate of any of the five volume regulars. The title is how those two facts fit together. He dies first more often than anyone on the roster, in 13.4% of his rounds, and wins only 32% of the opening duels he takes. That’s the job: he’s #1 in the ENTRYING composite and in support rounds (28%), the player who draws the first shot so the rest of the side knows where the fight is. Behind that first contact he’s busy. He leads the roster in the TRADING composite, trade-kill share (18.6%) and assisted kills (35% of his kills come off a teammate’s damage). He has the most assists of anyone (579, 5.4 per game), and the most utility damage per game of the volume regulars, 119 against a team average of 94. His 129 damage per kill, the highest on the roster, says the same thing from the other side: he softens far more targets than he finishes. Dust II and Nuke are where it works best: the top ENTRYING and TRADING scores on Dust II, the top TRADING score on Nuke, and records of 8–5 and 14–4, even though he rates only 0.73 and 0.76 there. The honest limit is that win rate is a team stat. It says the sides he played on won, not that he won them, and a 0.75 rating with little clutch threat is a real cost a weaker team couldn’t carry. But over 108 matches the pattern held: he takes the hits, the team takes the rounds.",
+     "notable": [
+      {
+       "label": "Utility damage per game",
+       "oldRank": 2,
+       "metric": "utilDamageGame",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "oldRank": 1,
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Assists per round",
+       "oldRank": 2,
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "Win rate",
+       "oldRank": 3,
+       "metric": "winRate",
+       "map": null
+      },
+      {
+       "label": "ENTRYING score",
+       "oldRank": 1,
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "TRADING score",
+       "oldRank": 1,
+       "metric": "tradingScore",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "oldRank": 1,
+       "metric": "assistedKills",
+       "map": null
+      },
+      {
+       "label": "Opening attempts%",
+       "oldRank": 2,
+       "metric": "openingAttempts",
+       "map": null
+      }
+     ],
+     "bestPistol": 27,
+     "endRank": 16772,
+     "peak": 19252
+    },
+    "torrek": {
+     "title": null,
+     "summary": "This rests on a small sample (14 games), so read it as an early sketch rather than a verdict. Over those games he grades as a careful, trade-first rifler. If the sample held, he’d rank #1 in survival rate (31.8%) and trade-kill share, and #2 in the TRADING composite and support rounds, and he takes the opening duel less often than anyone. His 1.02 rating sits right on the team average, so this is a steady profile rather than a breakout, and his teams went 9–5. The gap is utility: the lowest output in the group, with no utility kills at all.",
+     "notable": [
+      {
+       "label": "Maps with 1+ rating%",
+       "oldRank": 2,
+       "metric": "mapsPlusRating",
+       "map": null
+      },
+      {
+       "label": "Survival rate",
+       "oldRank": 1,
+       "metric": "survivalRate",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "oldRank": 4,
+       "metric": "kast",
+       "map": null
+      },
+      {
+       "label": "Fewest opening deaths per round",
+       "oldRank": 1,
+       "metric": "openingDeathsRound",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "oldRank": 2,
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Assists per round",
+       "oldRank": 3,
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "TRADING score",
+       "oldRank": 2,
+       "metric": "tradingScore",
+       "map": null
+      },
+      {
+       "label": "Fewest deaths per round",
+       "oldRank": 1,
+       "metric": "dpr",
+       "map": null
+      }
+     ],
+     "bestPistol": 3,
+     "endRank": null,
+     "peak": null
+    },
+    "kapi": {
+     "bestPistol": 1,
+     "endRank": null,
+     "peak": null
+    },
+    "ołmi": {
+     "title": "The Firestarter",
+     "summary": "Ołmi played the fewest S2 matches of the high-sample group (23), so this comes with the same asterisk as Jano’s. The games are spread from February to June rather than packed into one streak, but 23 is still a small window. Inside it he was the third-best player on the roster: a 1.10 rating, a hair behind Jano and ahead of every volume regular except Remo. The profile is built on the first half of the round. He’s second only to Remo in ADR (95.5), opening kills per round and opening success (57.9%), and level with Nefik for the second-best multikill rate. He’s also deeply involved in his teammates’ fights: the most assists per round on the roster, the most utility kills per round (though only 6 in total), and third in the UTILITY composite. When he dies, the team trades him back 20.3% of the time, the highest rate on the roster, which means he’s dying close to his teammates, in fights they can follow up. The kills, in turn, are mostly his own: the lowest assisted-kill share in the group, and a 47.6% headshot rate, sixth of seven, so this is damage and timing more than one-tap aim. Inferno, his most-played map at 7 games, shows the full version: a 1.07 rating and the top UTILITY score on the map. The second half of the round is where the profile runs out. He won just 4 clutches and posts a 26.7% 1v1 win rate, last on the roster in both. His teams went 12–10–1, a 54.5% win rate and second on the roster, but at this volume that’s the number to lean on least, along with his 3–0 run on Ancient. The traits carrying his case (damage, opening duels and utility) settle fast and look real. The clutch weakness is likely real too, but it rests on a very small count of late-round situations. Over 23 matches the shape is consistent: dangerous at the start of a round, much less so at the end of one.",
+     "notable": [
+      {
+       "label": "ADR",
+       "oldRank": 2,
+       "metric": "adr",
+       "map": null
+      },
+      {
+       "label": "Rating 3.0",
+       "oldRank": 3,
+       "metric": "rating30",
+       "map": null
+      },
+      {
+       "label": "Opening success %",
+       "oldRank": 2,
+       "metric": "openingSuccess",
+       "map": null
+      },
+      {
+       "label": "Opening kills per round",
+       "oldRank": 2,
+       "metric": "openingKillsRound",
+       "map": null
+      },
+      {
+       "label": "Utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": null
+      },
+      {
+       "label": "Assists per round",
+       "oldRank": 1,
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "Traded deaths%",
+       "oldRank": 1,
+       "metric": "tradedDeaths",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "oldRank": 3,
+       "metric": "kast",
+       "map": null
+      }
+     ],
+     "bestPistol": 10,
+     "endRank": null,
+     "peak": 19790
+    },
+    "jano": {
+     "title": "The Quiet Second",
+     "summary": "Jano played only 27 S2 matches, about a quarter of what the core regulars logged, so everything here carries a sample asterisk. They were spread across the whole season, February to June, rather than bunched into one hot stretch, and within that window he was one of the two best players on the roster behind Remo: a 1.10 rating and 1.18 K/D, both second, with the #2 KAST (73.1%), the #2 round swing (+1.7) and the second-best 1v1 win rate at 57.7%. What makes the profile distinct is how he gets there. He’s the most patient player on the team at the start of rounds, with the lowest share of opening duels taken (17.2%) and the fewest opening deaths per round. He spends that early time on grenades instead: the most utility damage per game on the roster (125, against a team average of 94) and the most enemy flash time per round, which puts him second in the UTILITY composite behind Badum. When the fights come he ends up on the right side of the trade, trading teammates back 1.34 times for every time he’s traded himself, second only to Remo. Mirage, his most-played map at 8 games, shows the full version: a 1.11 rating, the top UTILITY score on the map and a 5–2–1 record. The thin spots are real. His flash assists are few (8 in 27 games, below the team rate). When he does win the opening duel the team converts it only 60% of the time, last on the roster. And his maps outside Mirage are handfuls of two to five games each; Dust II’s 0.85 rating comes from just two. His teams went 15–10–2, the best win rate on the roster, and that’s the number to trust least, because records swing hardest on small samples. The stats carrying his case (rating, KAST, utility damage and duel-winning) are the ones that settle fastest, so the read is more reliable than 27 games suggests. On these numbers he’s S2’s second-best player by the narrowest of margins; the volume is the only thing missing.",
+     "notable": [
+      {
+       "label": "Rating 3.0",
+       "oldRank": 2,
+       "metric": "rating30",
+       "map": null
+      },
+      {
+       "label": "K/D",
+       "oldRank": 2,
+       "metric": "kd",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "oldRank": 2,
+       "metric": "kast",
+       "map": null
+      },
+      {
+       "label": "1v1 win%",
+       "oldRank": 2,
+       "metric": "oneVoneWin",
+       "map": null
+      },
+      {
+       "label": "Maps with 1+ rating%",
+       "oldRank": 2,
+       "metric": "mapsPlusRating",
+       "map": null
+      },
+      {
+       "label": "Utility damage per game",
+       "oldRank": 1,
+       "metric": "utilDamageGame",
+       "map": null
+      },
+      {
+       "label": "Enemies flashed per game",
+       "oldRank": 1,
+       "metric": "enemiesFlashedG",
+       "map": null
+      },
+      {
+       "label": "Fewest opening deaths per round",
+       "oldRank": 1,
+       "metric": "openingDeathsRound",
+       "map": null
+      }
+     ],
+     "bestPistol": 15,
+     "endRank": 22080,
+     "peak": 22086
+    },
+    "winiar": {
+     "bestPistol": 3,
+     "endRank": null,
+     "peak": null
+    },
+    "olek": {
+     "title": null,
+     "summary": "This rests on a small sample (11 games), so it’s a sketch and the verdict is modest. The individual numbers are thin, a 0.67 rating and 0.48 K/D, the lowest in the group, but there’s a consistent thread in how he plays. If the sample held, he’d rank #1 in the TRADING composite and in assisted-kill share, with nearly half his kills coming off a teammate’s damage, and #2 in trade-kill share and support rounds. So far it’s a follow-up, support-leaning profile rather than a fragging one. More games are needed before reading it either way.",
+     "notable": [
+      {
+       "label": "Support rounds%",
+       "oldRank": 2,
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Assists per round",
+       "oldRank": 3,
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "TRADING score",
+       "oldRank": 1,
+       "metric": "tradingScore",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "oldRank": 1,
+       "metric": "assistedKills",
+       "map": null
+      },
+      {
+       "label": "Opening deaths traded%",
+       "oldRank": 3,
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "Trade kills%",
+       "oldRank": 2,
+       "metric": "tradeKillsPct",
+       "map": null
+      },
+      {
+       "label": "ENTRYING score",
+       "oldRank": 5,
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "Last alive%",
+       "oldRank": 5,
+       "metric": "lastAlive",
+       "map": null
+      }
+     ],
+     "bestPistol": 1,
+     "endRank": null,
+     "peak": null
+    },
+    "mingdon": {
+     "bestPistol": 0,
+     "endRank": null,
+     "peak": null
+    },
+    "marcinek": {
+     "bestPistol": 4,
+     "endRank": 12368,
+     "peak": 13155
+    }
+   }
+  },
+  "S3": {
+   "radarMin": 15,
+   "boostersMin": 16,
+   "players": {
+    "remo": {
+     "title": "The Benchmark",
+     "summary": "Remo tops the S3 roster in rating (1.24), K/D (1.49), multikill rate and the FIREPOWER composite, and what turns that into a title is how few columns he doesn’t lead. He wins the opening duel 65% of the time, he’s the team’s best clutcher with 37 clutches won and the top clutch points per round, he has the best survival rate and KAST, and he throws the most useful flashes on the roster, at roughly three times the team’s flash-assist rate. Fragger, closer, survivor and utility player usually describe four different people; here they describe one. The headline numbers are backed by consistency: he cleared a 1.00 rating in 42 of his 52 maps, and he’s the top-rated player on four of the seven maps; only Ołmi and Jano, over a handful of games each, out-rate him on the other three. The interesting wrinkle is how he gets there. His headshot rate is the lowest of the regulars at 46%, so this isn’t one-tap precision — it’s volume and damage, plus a real AWP threat that accounts for one in eight of his kills and spikes on Mirage. The honest gaps are the support columns: trading, assists and support rounds all sit near the bottom of the roster, which fits a player the team builds around rather than one who builds around others. And the team record is a reminder of what one player can’t do alone — 26 wins and 26 losses, including 3–7 on Inferno while he posted a 1.22 rating there. Over 52 matches the shape is clear: when a round needed someone, it was usually him.",
+     "notable": [
+      {
+       "label": "Rating 3.0",
+       "oldRank": 1,
+       "metric": "rating30",
+       "map": null
+      },
+      {
+       "label": "K/D",
+       "oldRank": 1,
+       "metric": "kd",
+       "map": null
+      },
+      {
+       "label": "Multikill rate",
+       "oldRank": 1,
+       "metric": "multikillRate",
+       "map": null
+      },
+      {
+       "label": "Maps with 1+ rating%",
+       "oldRank": 1,
+       "metric": "mapsPlusRating",
+       "map": null
+      },
+      {
+       "label": "Opening success %",
+       "oldRank": 1,
+       "metric": "openingSuccess",
+       "map": null
+      },
+      {
+       "label": "Clutch points per round",
+       "oldRank": 1,
+       "metric": "clutchPtsRound",
+       "map": null
+      },
+      {
+       "label": "Enemies flashed per game",
+       "oldRank": 1,
+       "metric": "enemiesFlashedG",
+       "map": null
+      },
+      {
+       "label": "Survival rate",
+       "oldRank": 1,
+       "metric": "survivalRate",
+       "map": null
+      }
+     ],
+     "bestPistol": 34,
+     "endRank": 23960,
+     "peak": 25382
+    },
+    "nefik": {
+     "title": "The Second Gun",
+     "summary": "Nefik played more S3 games than anyone (63), and the profile that comes out of that volume is a genuine two-weapon player. On Dust II and Nuke he’s the team’s AWP — 38% of his Dust II kills and 23% of his Nuke kills come through the scope, both team highs, with Nuke sniper output more than four times the team average. On Inferno, Mirage, Ancient and Overpass he barely touches it and plays as a rifler, and his level hardly moves between the two modes: among the five players with 45+ games he’s second only to Remo on all six maps where he has a real sample, inside a tight 1.06–1.15 rating band. That steadiness is his best trait. The second is late rounds: 32 clutches won, second only to Remo, the #2 1v1 win rate, and the top clutch points per round on Nuke. The aim holds up too, with the third-best headshot rate overall and a team-best 68% on Ancient. Among the five players who logged 45+ games he’s the second-best by rating, behind only Remo; Ołmi and Jano rate higher, but over less than a third of his games. The honest caveats are real, though. He’s last on the roster in the UTILITY composite, near the bottom in entrying, and his teams won just 44% of his matches, sixth of seven. He isn’t the player who sets rounds up — he’s the one who finishes them, with whichever weapon the map asks for. Over 63 matches that’s a proven, repeatable role, not a hot streak.",
+     "notable": [
+      {
+       "label": "HS%",
+       "oldRank": 3,
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Clutches won",
+       "oldRank": 2,
+       "metric": "clutchesWon",
+       "map": null
+      },
+      {
+       "label": "1v1 win%",
+       "oldRank": 2,
+       "metric": "oneVoneWin",
+       "map": null
+      },
+      {
+       "label": "Nuke sniper kills per round",
+       "oldRank": 1,
+       "metric": "sniperKillsRound",
+       "map": "Nuke"
+      },
+      {
+       "label": "Nuke clutch points per round",
+       "oldRank": 1,
+       "metric": "clutchPtsRound",
+       "map": "Nuke"
+      },
+      {
+       "label": "Overpass utility kills per 100 rounds",
+       "oldRank": 2,
+       "metric": "utilKills100",
+       "map": "Overpass"
+      },
+      {
+       "label": "Dust II opening kills per round",
+       "oldRank": 2,
+       "metric": "openingKillsRound",
+       "map": "Dust II"
+      },
+      {
+       "label": "Trader on Mirage",
+       "oldRank": 2,
+       "metric": "tradeRatio",
+       "map": "Mirage"
+      }
+     ],
+     "bestPistol": 35,
+     "endRank": 17897,
+     "peak": 19999
+    },
+    "badum": {
+     "title": "Cleanup Crew",
+     "summary": "Badum’s S3 is the profile of a player who rarely goes first and rarely needs to. He takes the opening duel less often than anyone on the roster, and he makes up for it on the follow-up: the team-best assisted-kills rate, with 37.8% of his kills coming off a teammate’s damage, the second-highest share of trade kills, and the third-best TRADING composite. When the entry dies, Badum is usually the one punishing it, and when he does die first himself, the team trades him back more often than almost anyone else. The kills he gets are efficient too — at 103 damage per kill, only Remo wastes less damage finishing his targets. What he doesn’t have is a spike. His rating sits at a modest 1.00, fifth of seven, and his maps hold remarkably steady between 0.90 and 1.05; there’s no map where he takes over, and none where he disappears. The AWP is mostly shelved, with barely one in twenty of his kills coming through the scope. The honest read is that he’s a mid-table fragger with an above-table role: his teams won 48.9% of his matches, third-best on the roster, which fits a player whose value is in finishing what others start rather than starting it. Over 47 matches that’s a real, stable identity — not a star, but the teammate the stars need behind them.",
+     "notable": [
+      {
+       "label": "Lowest damage per kill",
+       "oldRank": 2,
+       "metric": "damagePerKill",
+       "map": null
+      },
+      {
+       "label": "Trade kills%",
+       "oldRank": 2,
+       "metric": "tradeKillsPct",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "oldRank": 1,
+       "metric": "assistedKills",
+       "map": null
+      },
+      {
+       "label": "Opening deaths traded%",
+       "oldRank": 2,
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "Inferno 1v1 win%",
+       "oldRank": 2,
+       "metric": "oneVoneWin",
+       "map": "Inferno"
+      },
+      {
+       "label": "Inferno utility kills per 100 rounds",
+       "oldRank": 2,
+       "metric": "utilKills100",
+       "map": "Inferno"
+      },
+      {
+       "label": "ENTRYING on Mirage",
+       "oldRank": 1,
+       "metric": "entryingScore",
+       "map": "Mirage"
+      },
+      {
+       "label": "Mirage HS%",
+       "oldRank": 2,
+       "metric": "hs",
+       "map": "Mirage"
+      }
+     ],
+     "bestPistol": 17,
+     "endRank": 19828,
+     "peak": 20399
+    },
+    "vulpes": {
+     "title": "The Space Maker",
+     "summary": "Vulpes has the second-lowest K/D of the S3 regulars at 0.72, cleared a 1.00 rating in fewer than one map in five, and none of that is the point. His job is the one the scoreboard can’t see. He’s #1 on the roster in the ENTRYING composite and #1 in support rounds on five of the seven maps — Ancient, Dust II, Mirage, Overpass and Train — which makes him the player sent into contact so someone else can take the space behind him. What turns that into value rather than just deaths is the next number: no other regular gets traded as often, and when he’s the first to fall, the team pays it back 25.3% of the time, again the best among the regulars. He also leads the team in assists per round, with 342 assists across 60 matches, and the kills he does get are more often trades than anyone else’s in the regular rotation. That’s a down-payment model: Vulpes spends his life early, and the team collects on it. The costs are plain and shouldn’t be dressed up. He loses more isolated duels than anyone — a 37% 1v1 win rate, last on the team — wins only 43% of his opening duels, and his utility output is below average, so his value sits almost entirely in positioning and timing rather than mechanics. A disorganized side would waste him. His teams won 46.7% of his matches, right at the team average, about what you’d expect from a player whose work only shows up when someone else cashes it in.",
+     "notable": [
+      {
+       "label": "ENTRYING score",
+       "oldRank": 1,
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "TRADING score",
+       "oldRank": 1,
+       "metric": "tradingScore",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "oldRank": 2,
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Traded deaths%",
+       "oldRank": 1,
+       "metric": "tradedDeaths",
+       "map": null
+      },
+      {
+       "label": "Opening deaths traded%",
+       "oldRank": 1,
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "Assists per round",
+       "oldRank": 1,
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "Overpass win rate",
+       "oldRank": 2,
+       "metric": "winRate",
+       "map": "Overpass"
+      },
+      {
+       "label": "Assisted kills%",
+       "oldRank": 2,
+       "metric": "assistedKills",
+       "map": null
+      }
+     ],
+     "bestPistol": 17,
+     "endRank": 14773,
+     "peak": 15118
+    },
+    "krakers": {
+     "title": "The Battering Ram",
+     "summary": "Krakers is the lowest-rated of the S3 regulars at 0.77, with the lowest K/D (0.59) and ADR among them, and he cleared a 1.00 rating in only 6 of his 62 maps. Those numbers are real, and the title doesn’t pretend otherwise. But they describe a job as much as a level. He takes the opening duel more often than anyone on the roster and leads the team in support rounds, which makes him the side’s most frequent first point of contact — and first contact is where ratings go to die. He loses that duel more than he wins it, with a 39% opening success rate, the lowest of the regulars, yet when he does win it the round goes the team’s way 69% of the time. The other half of the breach is the grenades. He does the most utility damage on the roster, 120 per game against a team average of 91 and a huge 224 per game on Inferno, and he’s top three in assists per round. His damage per kill is the team’s highest, which says the same thing from another angle: he softens targets far more often than he finishes them. That’s the breacher’s trade — throw the utility, take the first look, and accept that the frags land on someone else’s line. The costs aren’t small. The team’s lowest survival rate and KAST mean he gives up a lot of rounds early, and a side that doesn’t follow him in gets nothing back. His teams went 28–34. The value is real, but it’s narrow, and it depends on the four people behind him.",
+     "notable": [
+      {
+       "label": "Utility damage per game",
+       "oldRank": 1,
+       "metric": "utilDamageGame",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "oldRank": 1,
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Opening attempts%",
+       "oldRank": 1,
+       "metric": "openingAttempts",
+       "map": null
+      },
+      {
+       "label": "ENTRYING score",
+       "oldRank": 2,
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "TRADING on Overpass",
+       "oldRank": 1,
+       "metric": "tradingScore",
+       "map": "Overpass"
+      },
+      {
+       "label": "UTILITY on Inferno",
+       "oldRank": 1,
+       "metric": "utilityScore",
+       "map": "Inferno"
+      },
+      {
+       "label": "Nuke assists per round",
+       "oldRank": 1,
+       "metric": "assistsRound",
+       "map": "Nuke"
+      },
+      {
+       "label": "Dust II opening deaths traded%",
+       "oldRank": 1,
+       "metric": "openingDeathsTraded",
+       "map": "Dust II"
+      }
+     ],
+     "bestPistol": 23,
+     "endRank": 12576,
+     "peak": 14999
+    },
+    "ołmi": {
+     "title": "The Win Condition",
+     "summary": "Ołmi only played 18 S3 matches, and in that window he was the most complete player on the roster not named Remo. He holds the team-best ADR (98.9, a hair above Remo), the best headshot rate (57.1%) and the best win rate (10–8, 55.6%), and he’s second in rating, K/D, KAST, survival and maps with a 1.00+ rating. What makes the profile unusual is that it’s genuinely two-way: he’s also second in the UTILITY and TRADING composites and in assists per round, so the damage comes alongside the support work rather than instead of it. The title comes from what’s missing. He won just 4 clutches and is rarely the last player standing — not because he loses late rounds, but because his rounds tend to be settled before they get there. When he wins the opening duel the team takes the round 74% of the time, the best mark on the roster, and he’s the second-hardest regular to kill first. He decides rounds early and leaves little for the endgame. The caveat has to be stated plainly: 18 matches is a fraction of what the core regulars played, and his Mirage run (5 wins from 5) is exactly the kind of small-sample streak that won’t hold forever. But the stats carrying his case — damage, accuracy, KAST, utility — are the ones that settle fastest, so the read is more trustworthy than the volume suggests. On these numbers he’s the #2 on the roster, ahead of Jano by a hair, with the sample as the only asterisk.",
+     "notable": [
+      {
+       "label": "ADR",
+       "oldRank": 1,
+       "metric": "adr",
+       "map": null
+      },
+      {
+       "label": "HS%",
+       "oldRank": 1,
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Win rate",
+       "oldRank": 1,
+       "metric": "winRate",
+       "map": null
+      },
+      {
+       "label": "Rating 3.0",
+       "oldRank": 2,
+       "metric": "rating30",
+       "map": null
+      },
+      {
+       "label": "Maps with 1+ rating%",
+       "oldRank": 2,
+       "metric": "mapsPlusRating",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "oldRank": 2,
+       "metric": "kast",
+       "map": null
+      },
+      {
+       "label": "Utility kills per 100 rounds",
+       "oldRank": 2,
+       "metric": "utilKills100",
+       "map": null
+      },
+      {
+       "label": "Win% after opening",
+       "oldRank": 1,
+       "metric": "winAfterOpening",
+       "map": null
+      }
+     ],
+     "bestPistol": 15,
+     "endRank": null,
+     "peak": null
+    },
+    "torrek": {
+     "title": null,
+     "summary": "This rests on a small sample (12 games), so read it as an early sketch rather than a verdict. Over those games he grades as a trade-first role player: he’d rank #1 in trade-kill share, traded deaths and the ENTRYING composite, and second in TRADING, if the sample held. When he died first, the team traded him back 34.8% of the time, nearly double the team average. He rarely takes the opening duel himself, and his fragging sits around replacement level (a 0.93 rating, 0.85 K/D), so this is a structure profile rather than a star one — but it’s a coherent one.",
+     "notable": [
+      {
+       "label": "Win rate",
+       "oldRank": 2,
+       "metric": "winRate",
+       "map": null
+      },
+      {
+       "label": "TRADING score",
+       "oldRank": 2,
+       "metric": "tradingScore",
+       "map": null
+      },
+      {
+       "label": "ENTRYING score",
+       "oldRank": 1,
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "Traded deaths%",
+       "oldRank": 1,
+       "metric": "tradedDeaths",
+       "map": null
+      },
+      {
+       "label": "Opening deaths traded%",
+       "oldRank": 1,
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "Support rounds%",
+       "oldRank": 3,
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "Trade kills%",
+       "oldRank": 1,
+       "metric": "tradeKillsPct",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "oldRank": 2,
+       "metric": "assistedKills",
+       "map": null
+      }
+     ],
+     "bestPistol": 4,
+     "endRank": null,
+     "peak": null
+    },
+    "kapi": {
+     "title": null,
+     "summary": "This rests on a small sample (11 games), so treat it as an early sketch rather than a verdict. The most trustworthy thread is caution: over those games he’d rank among the hardest players on the roster to kill early, with the second-lowest opening-death rate and the second-longest time alive per round, and when he did die first, the team traded him back more often than it did any regular. A 55% headshot rate hasn’t turned into much yet: a 0.93 rating. The gap is utility — the lowest grenade output in the group by a wide margin — and his teams went 4–7. A careful rifler, waiting on volume.",
+     "notable": [
+      {
+       "label": "HS%",
+       "oldRank": 3,
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Maps with 1+ rating%",
+       "oldRank": 5,
+       "metric": "mapsPlusRating",
+       "map": null
+      },
+      {
+       "label": "Fewest opening deaths per round",
+       "oldRank": 2,
+       "metric": "openingDeathsRound",
+       "map": null
+      },
+      {
+       "label": "Last alive%",
+       "oldRank": 3,
+       "metric": "lastAlive",
+       "map": null
+      },
+      {
+       "label": "Time alive per round",
+       "oldRank": 2,
+       "metric": "timeAliveRound",
+       "map": null
+      },
+      {
+       "label": "Saves per round loss",
+       "oldRank": 4,
+       "metric": "savesPerLoss",
+       "map": null
+      },
+      {
+       "label": "Opening deaths traded%",
+       "oldRank": 1,
+       "metric": "openingDeathsTraded",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "oldRank": 4,
+       "metric": "assistedKills",
+       "map": null
+      }
+     ],
+     "bestPistol": 5,
+     "endRank": null,
+     "peak": null
+    },
+    "jano": {
+     "title": "The Lone Wolf",
+     "summary": "Jano’s S3 numbers describe a player who does his best work alone. Over 18 matches he leads the roster in sniper share (17.6% of his kills through the scope) and the SNIPING composite, takes the most opening kills per round, wins the most isolated 1v1s (55.6%), and spends the longest time alive per round — fittingly, he’s also the player most often left as the last one standing. Add the second-best headshot rate, FIREPOWER composite and multikill rate, and a 1.14 rating that’s third on the team, and the individual case is strong. The other side of the lone wolf is that he barely interacts with the pack. He’s last on the roster in TRADING, assists per round and the ENTRYING composite, and when he dies first the team rarely trades him back. That’s what a lurking AWP looks like in the numbers: his kills come from his own angles rather than off a teammate’s damage, and his deaths happen where nobody can follow up. The most uncomfortable number is the result. His teams went 7–11, the worst record among the regulars, and his opening kills turned into round wins only 57% of the time, sixth of seven — the picks happened, but too often in rounds the team couldn’t convert. The caveat is volume: 18 matches is a small window, and the record in particular is the kind of stat that swings hardest on few games. The mechanics, though — the aim, the AWP, the duels — are the traits that show through fastest, and those look real.",
+     "notable": [
+      {
+       "label": "HS%",
+       "oldRank": 2,
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Opening kills per round",
+       "oldRank": 1,
+       "metric": "openingKillsRound",
+       "map": null
+      },
+      {
+       "label": "First kill in won rounds%",
+       "oldRank": 2,
+       "metric": "firstKillWonRounds",
+       "map": null
+      },
+      {
+       "label": "Sniper kills per round",
+       "oldRank": 1,
+       "metric": "sniperKillsRound",
+       "map": null
+      },
+      {
+       "label": "1v1 win%",
+       "oldRank": 1,
+       "metric": "oneVoneWin",
+       "map": null
+      },
+      {
+       "label": "Clutch points per round",
+       "oldRank": 2,
+       "metric": "clutchPtsRound",
+       "map": null
+      },
+      {
+       "label": "Trade/being traded ratio",
+       "oldRank": 1,
+       "metric": "tradeRatio",
+       "map": null
+      },
+      {
+       "label": "Utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": null
+      }
+     ],
+     "bestPistol": 16,
+     "endRank": null,
+     "peak": 21989
+    },
+    "bator": {
+     "bestPistol": 1,
+     "endRank": 18095,
+     "peak": 18095
+    },
+    "tytan": {
+     "bestPistol": 0,
+     "endRank": null,
+     "peak": null
+    },
+    "kapciuszek": {
+     "bestPistol": 0,
+     "endRank": null,
+     "peak": 18588
+    },
+    "ala": {
+     "bestPistol": 0,
+     "endRank": null,
+     "peak": null
+    },
+    "olek": {
+     "bestPistol": 0,
+     "endRank": null,
+     "peak": null
+    },
+    "winiar": {
+     "bestPistol": 0,
+     "endRank": null,
+     "peak": null
+    }
+   }
+  },
+  "S4": {
+   "radarMin": 30,
+   "boostersMin": 25,
+   "players": {
+    "remo": {
+     "title": "The Ceiling",
+     "summary": "Remo is the best player on the roster, and the stats don't leave much room to argue otherwise — a 1.29 rating that sits clear of the field, with the top marks in K/D, ADR, opening duels, clutches, and survival. What makes the title fit isn't just that he's first, it's what kind of first he is. He takes more opening duels than almost anyone (second in attempts), the part of the game where you're supposed to trade your life for space, and still posts the best survival rate on the team while doing it. Those two things usually pull against each other; in his profile they coexist. He also does the quieter work — team-best flash support — which is the sort of thing star fraggers often leave to lesser players. Over 260 matches there's no sample-size caveat to lean on, so this is just the shape of him. The honest framing is that he's the height the rest of the roster is measured against: not because everyone else is bad, but because he's set the bar a notch above where second place lives. He'll have off maps like anyone, and Mirage is the one map where someone out-rated him (Ołmi, over 9 games). But across the season, when the team needs a round opened, a clutch closed, or simply someone to out-frag the other side's best, he's the answer more often than not.",
+     "notable": [
+      {
+       "label": "Rating 3.0",
+       "oldRank": 1,
+       "metric": "rating30",
+       "map": null
+      },
+      {
+       "label": "Opening success %",
+       "oldRank": 1,
+       "metric": "openingSuccess",
+       "map": null
+      },
+      {
+       "label": "Clutch points per round",
+       "oldRank": 1,
+       "metric": "clutchPtsRound",
+       "map": null
+      },
+      {
+       "label": "Survival rate",
+       "oldRank": 1,
+       "metric": "survivalRate",
+       "map": null
+      },
+      {
+       "label": "Multikill rate",
+       "oldRank": 1,
+       "metric": "multikillRate",
+       "map": null
+      },
+      {
+       "label": "Enemies flashed per game",
+       "oldRank": 1,
+       "metric": "enemiesFlashedG",
+       "map": null
+      },
+      {
+       "label": "ADR",
+       "oldRank": 1,
+       "metric": "adr",
+       "map": null
+      },
+      {
+       "label": "Maps with 1+ rating%",
+       "oldRank": 1,
+       "metric": "mapsPlusRating",
+       "map": null
+      }
+     ],
+     "bestPistol": 162,
+     "endRank": 27268,
+     "peak": 28158
+    },
+    "nefik": {
+     "title": "The Precision Instrument",
+     "summary": "Where Remo overwhelms, Nefik dissects, and the difference between them is a real stylistic split rather than just a gap in level. His defining number is a headshot rate above 52% — and crucially, not as a one-map fluke: he's the team's best on Ancient and Anubis and top four on every other map in the pool. That's not the byproduct of aggression, it's accuracy as a method: he wins duels by putting the first bullet where it ends the fight, rather than trading damage until someone falls. The instrument label reaches past raw aim, though. On Nuke he's the AWP and the round-closer, leading the map in clutch points per round — the guy left in the 1vX who walks out of it. On Anubis he's the best on the team at disciplined trading, and wins 61% of his isolated 1v1s there. Among the everyday players he's unmistakably the #2 star (only Remo and the part-time Ołmi rate higher than his 1.13), but the role is distinct enough from Remo's that they don't overlap: one kicks the door in, the other reliably hits what he aims at when the round is on the line. Across 242 matches, none of this is projection — the precision is a proven, repeatable feature, the kind of consistency that lets a team build structure around him rather than hoping he shows up.",
+     "notable": [
+      {
+       "label": "Headshot %",
+       "oldRank": 2,
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Trader on Anubis",
+       "oldRank": 1,
+       "metric": "anubisTradeRatio",
+       "map": "Anubis"
+      },
+      {
+       "label": "Sniper kills per round Nuke",
+       "oldRank": 1,
+       "metric": "sniperKillsRound",
+       "map": "Nuke"
+      },
+      {
+       "label": "Nuke clutch points per round",
+       "oldRank": 1,
+       "metric": "clutchPtsRound",
+       "map": "Nuke"
+      },
+      {
+       "label": "Overpass utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": "Overpass"
+      },
+      {
+       "label": "Dust II opening kills per round",
+       "oldRank": 1,
+       "metric": "openingKillsRound",
+       "map": "Dust II"
+      },
+      {
+       "label": "Dust II clutch points per round",
+       "oldRank": 1,
+       "metric": "clutchPtsRound",
+       "map": "Dust II"
+      },
+      {
+       "label": "Rating 3.0",
+       "oldRank": 3,
+       "metric": "rating30",
+       "map": null
+      }
+     ],
+     "bestPistol": 135,
+     "endRank": 24058,
+     "peak": 25612
+    },
+    "vulpes": {
+     "title": "The Sacrifice Play",
+     "summary": "Vulpes has one of the lowest K/D figures among the regulars, and it genuinely doesn't matter, because fragging was never the assignment. He is the purest support anchor on the roster — #1 in support rounds on four maps and top three on all seven, #1 in entrying — and the number that redeems the modest K/D is his league-best traded-deaths percentage. When Vulpes dies, his death gets used: converted into a teammate's trade kill more often than anyone else's, rather than thrown away for nothing. That is the sacrifice play written in numbers. He takes first contact, opens the site, and sells his life at a price the team actually collects, which is a completely different thing from dying uselessly. On a scoreboard he looks quiet, sometimes near the bottom; on a round-by-round basis he's doing the structural work that makes everyone else's kills possible. The important caveat is that this value only exists inside a team that knows how to cash it — a disorganized side would let his deaths go to waste and he'd just look bad. This one doesn't, which is exactly why the sacrifice keeps paying off. He's not a passenger dressed up in kind words; he's a role player doing a hard, thankless job well.",
+     "notable": [
+      {
+       "label": "Support rounds%",
+       "oldRank": 1,
+       "metric": "supportRounds",
+       "map": null
+      },
+      {
+       "label": "ENTRYING score",
+       "oldRank": 1,
+       "metric": "entryingScore",
+       "map": null
+      },
+      {
+       "label": "Traded deaths%",
+       "oldRank": 1,
+       "metric": "tradedDeaths",
+       "map": null
+      },
+      {
+       "label": "Assisted kills%",
+       "oldRank": 1,
+       "metric": "assistedKills",
+       "map": null
+      },
+      {
+       "label": "Damage per kill",
+       "oldRank": 2,
+       "metric": "damagePerKill",
+       "map": null
+      },
+      {
+       "label": "Nuke win% after opening",
+       "oldRank": 1,
+       "metric": "winAfterOpening",
+       "map": "Nuke"
+      },
+      {
+       "label": "Dust II utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": "Dust II"
+      },
+      {
+       "label": "Overpass win rate",
+       "oldRank": 2,
+       "metric": "winRate",
+       "map": "Overpass"
+      }
+     ],
+     "bestPistol": 57,
+     "endRank": 16121,
+     "peak": 18241
+    },
+    "badum": {
+     "title": "Feast or Nap",
+     "summary": "Badum is the second AWP among the everyday players, behind Remo, and the most map-dependent of them, and the title owns both halves without flinching. On his comfort maps, he feasts: top-tier AWP output on Dust II and Inferno, the team-best headshot rate on Mirage, and the kind of patient angle-holding that keeps him alive longer on Inferno than any other everyday player, with a 62% isolated-duel win rate there. When the map suits him, he's a genuine second sniper threat — not a stand-in, a real one. Then there are the naps. On his weak maps, Dust II especially, his rating sags to 0.89 even though his AWP usage stays high, against 1.07 on Nuke, and no other regular swings that far between maps where he played 10+ games. That's less a flaw than a usage instruction. Badum is a lever, not a constant: deployed where he feasts, he tilts a map; asked to carry one where he naps, the numbers quietly collapse. The coaching value is in knowing which is which ahead of time, because the data draws the line clearly. He's the player whose ceiling and floor sit further apart than anyone's — and the trick to getting the ceiling is simply not putting him in a position to hit the floor.",
+     "notable": [
+      {
+       "label": "Inferno sniper kills per round",
+       "oldRank": 1,
+       "metric": "sniperKillsRound",
+       "map": "Inferno"
+      },
+      {
+       "label": "Dust II sniper kills per round",
+       "oldRank": 1,
+       "metric": "sniperKillsRound",
+       "map": "Dust II"
+      },
+      {
+       "label": "Mirage HS%",
+       "oldRank": 1,
+       "metric": "hs",
+       "map": "Mirage"
+      },
+      {
+       "label": "Inferno 1v1 win%",
+       "oldRank": 1,
+       "metric": "oneVoneWin",
+       "map": "Inferno"
+      },
+      {
+       "label": "Inferno utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": "Inferno"
+      },
+      {
+       "label": "OPENING on Inferno",
+       "oldRank": 1,
+       "metric": "openingScore",
+       "map": "Inferno"
+      },
+      {
+       "label": "Win rate on Mirage",
+       "oldRank": 2,
+       "metric": "winRate",
+       "map": "Mirage"
+      },
+      {
+       "label": "Win rate on Overpass",
+       "oldRank": 3,
+       "metric": "winRate",
+       "map": "Overpass"
+      }
+     ],
+     "bestPistol": 69,
+     "endRank": 23792,
+     "peak": 26238
+    },
+    "krakers": {
+     "title": "The Softening Agent",
+     "summary": "Krakers has the lowest K/D of any regular on the roster, and like Vulpes, that fact is almost beside the point once you see what he actually does. He throws the most damaging grenades on the team by a clear margin — #1 in utility damage per game — and leads in assists per round while posting the highest damage-per-kill of the regulars. Those three numbers tell one coherent story: he isn't finishing kills, he's manufacturing them for other people. The high damage-per-kill means he's consistently chipping enemies down without landing the final shot; the utility and the assists mean that chip damage keeps turning into someone else's frag. He's the softening agent in the most literal sense — the one who breaks the target down so a teammate can put it away. There's a real honesty required here: in isolation, a 0.51 K/D looks alarming, and a solo-queue version of Krakers would struggle. But in a structured side that trades his aggression and uses his utility, he's doing high-value work that simply doesn't show up where casual observers look. The right way to measure him isn't his own scoreboard line — it's the kills his teammates get because of him, and by that measure he's one of the most valuable role players here.",
+     "notable": [
+      {
+       "label": "Utility damage per game",
+       "oldRank": 1,
+       "metric": "utilDamageGame",
+       "map": null
+      },
+      {
+       "label": "Assists per round",
+       "oldRank": 1,
+       "metric": "assistsRound",
+       "map": null
+      },
+      {
+       "label": "Opening attempts%",
+       "oldRank": 1,
+       "metric": "openingAttempts",
+       "map": null
+      },
+      {
+       "label": "TRADING on Ancient",
+       "oldRank": 1,
+       "metric": "tradingScore",
+       "map": "Ancient"
+      },
+      {
+       "label": "Dust II win% after opening",
+       "oldRank": 1,
+       "metric": "winAfterOpening",
+       "map": "Dust II"
+      },
+      {
+       "label": "Nuke support rounds%",
+       "oldRank": 1,
+       "metric": "supportRounds",
+       "map": "Nuke"
+      },
+      {
+       "label": "Damage per kill",
+       "oldRank": 1,
+       "metric": "damagePerKill",
+       "map": null
+      },
+      {
+       "label": "Overpass utility kills per 100 rounds",
+       "oldRank": 2,
+       "metric": "utilKills100",
+       "map": "Overpass"
+      }
+     ],
+     "bestPistol": 43,
+     "endRank": 14588,
+     "peak": 17810
+    },
+    "marcinek": {
+     "title": null,
+     "summary": "Everything here rests on a small sample (about 16 games), so treat it as an early sketch rather than a verdict. The most trustworthy thing in it is his aim: a headshot rate near 57% over those games, which if it holds would be among the most precise on the roster. He pairs that with heavy, lethal utility usage — top-tier grenade damage per game — suggesting a precise, utility-forward rifler. His per-map splits are dominated by one-to-four-game noise and shouldn't be read literally, but the two traits that stabilize fastest, accuracy and utility, are both encouraging. A promising profile waiting on volume.",
+     "notable": [
+      {
+       "label": "HS%",
+       "oldRank": 1,
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "Utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": null
+      },
+      {
+       "label": "Damage per kill",
+       "oldRank": 2,
+       "metric": "damagePerKill",
+       "map": null
+      },
+      {
+       "label": "1on1 win%",
+       "oldRank": 2,
+       "metric": "oneVoneWin",
+       "map": null
+      },
+      {
+       "label": "Nuke win% after opening",
+       "oldRank": 1,
+       "metric": "winAfterOpening",
+       "map": "Nuke"
+      },
+      {
+       "label": "Nuke win rate",
+       "oldRank": 1,
+       "metric": "winRate",
+       "map": "Nuke"
+      },
+      {
+       "label": "Inferno support rounds%",
+       "oldRank": 1,
+       "metric": "supportRounds",
+       "map": "Inferno"
+      },
+      {
+       "label": "Overpass opening success%",
+       "oldRank": 3,
+       "metric": "openingSuccess",
+       "map": "Overpass"
+      }
+     ],
+     "bestPistol": 4,
+     "endRank": null,
+     "peak": null
+    },
+    "torrek": {
+     "title": "Mr. Dependable",
+     "summary": "Torrek is the strongest of the roster's not-a-star regulars, and his entire appeal is that you always know what you're getting from him. A 0.99 K/D, a 1.01 rating, the second-most assists per round on the team, and a top-three KAST that means he almost never has a genuinely useless round — this is a profile built on floor, not ceiling. He's the connector, the piece that links the fraggers to the support core, and his best map, Ancient, is where every facet of his game peaks at once: opening duels, utility damage, and assists all top out together there. What he doesn't have is a signature elite stat, and he doesn't need one. His value is the absence of variance. He rarely throws his life away, rarely vanishes from a round, and reliably turns in the kind of quietly-positive game that gives the stars the stable base they need to take risks. Teams that live and die by their top two players tend to collapse when those two have an off night; a Torrek is the insurance against that, the player whose steady 1.0-ish contribution keeps the floor from falling out. The thin spots are honest — a slightly negative round swing on Overpass, and per-map samples modest enough that his map splits are indicators rather than gospel — but the core trait, dependability, is exactly what the title promises and exactly what the numbers show.",
+     "notable": [
+      {
+       "label": "Traded deaths%",
+       "oldRank": 3,
+       "metric": "tradedDeaths",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "oldRank": 3,
+       "metric": "kast",
+       "map": null
+      },
+      {
+       "label": "Ancient utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": "Ancient"
+      },
+      {
+       "label": "Mirage 1v1 win%",
+       "oldRank": 1,
+       "metric": "oneVoneWin",
+       "map": "Mirage"
+      },
+      {
+       "label": "Overpass opening success%",
+       "oldRank": 3,
+       "metric": "openingSuccess",
+       "map": "Overpass"
+      },
+      {
+       "label": "Overpass opening deaths per round",
+       "oldRank": 1,
+       "metric": "openingDeathsRound",
+       "map": "Overpass"
+      },
+      {
+       "label": "Anubis support rounds%",
+       "oldRank": 2,
+       "metric": "supportRounds",
+       "map": "Anubis"
+      },
+      {
+       "label": "Saves per round loss",
+       "oldRank": 2,
+       "metric": "savesPerLoss",
+       "map": null
+      }
+     ],
+     "bestPistol": 35,
+     "endRank": 25000,
+     "peak": 26384
+    },
+    "mingdon": {
+     "bestPistol": 0,
+     "endRank": null,
+     "peak": null
+    },
+    "jano": {
+     "title": "The Duelist",
+     "summary": "Give Jano a fair fight and he tends to win it. His signature is the team's best 1v1 win rate — north of three-quarters — propped up by the top headshot rate on the roster and the best win-percentage-after-opening among the regulars. String those together and you get a clear picture: when he takes the opening duel, the round leans the team's way; when he's stranded in an isolated standoff, he usually walks out of it. He's a precise, duel-winning fragger cut from the same cloth as the game's aggressive stars, the kind of player who turns a coinflip situation into a favorable one through raw mechanics. The caveat has to be loud, though, because it's the whole context: at 31 matches this is a promising sketch rather than a finished portrait, and several of his flashier map splits rest on six or seven games where a single good series moves the number a lot. What keeps it from being empty hype is which stats are carrying it — accuracy and duel-winning are among the traits that show through fastest on a small sample, so the signal is more trustworthy than, say, a win rate would be at the same volume. The duelist looks real. He just needs the games to prove the ceiling is as high as the early numbers hint.",
+     "notable": [
+      {
+       "label": "1on1 win%",
+       "oldRank": 1,
+       "metric": "oneVoneWin",
+       "map": null
+      },
+      {
+       "label": "Win% after opening",
+       "oldRank": 1,
+       "metric": "winAfterOpening",
+       "map": null
+      },
+      {
+       "label": "HS%",
+       "oldRank": 1,
+       "metric": "hs",
+       "map": null
+      },
+      {
+       "label": "First kill in won rounds%",
+       "oldRank": 1,
+       "metric": "firstKillWonRounds",
+       "map": null
+      },
+      {
+       "label": "Ancient clutch points per round",
+       "oldRank": 1,
+       "metric": "clutchPtsRound",
+       "map": "Ancient"
+      },
+      {
+       "label": "Ancient sniper kills per round",
+       "oldRank": 1,
+       "metric": "sniperKillsRound",
+       "map": "Ancient"
+      },
+      {
+       "label": "Nuke traded deaths%",
+       "oldRank": 1,
+       "metric": "tradedDeaths",
+       "map": "Nuke"
+      },
+      {
+       "label": "Mirage utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": "Mirage"
+      }
+     ],
+     "bestPistol": 18,
+     "endRank": 23472,
+     "peak": 23472
+    },
+    "ołmi": {
+     "title": "The Winning Habit",
+     "summary": "Ołmi has the simplest case on the whole roster: his teams win more than anyone else's, a 62.9% win rate that holds up map after map rather than riding one hot stretch, and the underlying numbers say it's earned rather than lucky. He's #1 in KAST, meaning he contributes something useful — a kill, an assist, a survival, a trade — in nearly four of every five rounds he plays, and he's #1 in utility, so that contribution isn't one-dimensional. He's the second-best-rated player on the team behind only Remo, and unlike the other high-raters, his profile is genuinely two-way: he frags, he survives, and he throws lethal utility, all at once, without a glaring hole. The habit in the title is the point — winning, for Ołmi, doesn't look like a spike, it looks like a baseline. The one caveat worth stating plainly is the sample: at 66 matches he's played meaningfully less than the true regulars, and a couple of his gaudier map win rates come from small handfuls of games. But the stats doing the heavy lifting for his case — win rate, KAST, utility — are precisely the ones that stabilize fastest and are least likely to be sample noise. The likeliest read isn't that he got lucky over 66 games; it's that he's quietly one of the two best players here and the results follow him around because of it.",
+     "notable": [
+      {
+       "label": "Win rate",
+       "oldRank": 1,
+       "metric": "winRate",
+       "map": null
+      },
+      {
+       "label": "KAST",
+       "oldRank": 1,
+       "metric": "kast",
+       "map": null
+      },
+      {
+       "label": "Utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": null
+      },
+      {
+       "label": "Ancient opening kills per round",
+       "oldRank": 1,
+       "metric": "openingKillsRound",
+       "map": "Ancient"
+      },
+      {
+       "label": "Inferno clutch points per round",
+       "oldRank": 1,
+       "metric": "clutchPtsRound",
+       "map": "Inferno"
+      },
+      {
+       "label": "Nuke 1v1 win%",
+       "oldRank": 1,
+       "metric": "oneVoneWin",
+       "map": "Nuke"
+      },
+      {
+       "label": "ADR",
+       "oldRank": 2,
+       "metric": "adr",
+       "map": null
+      },
+      {
+       "label": "Rating 3.0",
+       "oldRank": 2,
+       "metric": "rating30",
+       "map": null
+      }
+     ],
+     "bestPistol": 49,
+     "endRank": 26489,
+     "peak": 26489
+    },
+    "tytan": {
+     "title": "The Careful Sniper",
+     "summary": "Tytan is the roster's most cautious AWPer, and every word of that is a compliment in context. His defining stat is the lowest opening-death rate on the team — he simply refuses to give up cheap first blood — paired with being the most sniper-committed player by share of kills. Put those together and you get a back-line sniper who treats his own life as the resource to protect: he holds his angle, waits for the shot, and doesn't peek into a duel he hasn't already half-won. The supporting numbers back the picture. He posts the longest time-alive-per-round on Mirage and top-two weapon-saving discipline on Nuke, both hallmarks of a player who'd rather bank a rifle for next round than throw it away on a lost one. The honest frame is that he's a sub-1.0 player overall who effectively plays two maps, so the ceiling here is narrow and nobody should pretend otherwise — this is a role, not a star turn. But within that lane, the careful sniper is genuinely useful: a low-risk AWP you slot onto his comfort maps and trust not to lose you the opening round through impatience. He won't win you a map by himself, but he also won't quietly bleed you one, and there's real value in a sniper you never have to worry about.",
+     "notable": [
+      {
+       "label": "Opening deaths per round",
+       "oldRank": 1,
+       "metric": "openingDeathsRound",
+       "map": null
+      },
+      {
+       "label": "Sniper kills%",
+       "oldRank": 1,
+       "metric": "sniperKillsPct",
+       "map": null
+      },
+      {
+       "label": "Mirage win% after opening",
+       "oldRank": 1,
+       "metric": "winAfterOpening",
+       "map": "Mirage"
+      },
+      {
+       "label": "Mirage time alive per round",
+       "oldRank": 1,
+       "metric": "timeAliveRound",
+       "map": "Mirage"
+      },
+      {
+       "label": "Nuke saves per round loss",
+       "oldRank": 2,
+       "metric": "savesPerLoss",
+       "map": "Nuke"
+      },
+      {
+       "label": "Nuke traded deaths%",
+       "oldRank": 2,
+       "metric": "tradedDeaths",
+       "map": "Nuke"
+      },
+      {
+       "label": "Mirage sniper kills per round",
+       "oldRank": 2,
+       "metric": "sniperKillsRound",
+       "map": "Mirage"
+      },
+      {
+       "label": "Nuke win rate",
+       "oldRank": 3,
+       "metric": "winRate",
+       "map": "Nuke"
+      }
+     ],
+     "bestPistol": 11,
+     "endRank": 12282,
+     "peak": 14349
+    },
+    "kapi": {
+     "title": "The Careful Aggressor",
+     "summary": "Kapi's title is a tension he lives inside comfortably, but it needs stating precisely, because the easy version of it is wrong. He is not a high-volume entry who's always first through the door — in fact he has one of the lowest opening-attempts rates on the roster, taking first contact less often than almost anyone. The \"aggressor\" half is about quality, not quantity: when he does choose to enter, he's efficient about it, winning the opening duel more than twice as often as he loses it on Mirage and posting some of the lowest opening-death rates on several maps. That's the careful half doing the real work. He picks his moments, and when he picks them he rarely hands the enemy a free pick. He also leads the team in the TRADING composite, so the aggression he does commit to feeds the round structure rather than gambling it away. His overall rating is 0.89, so this isn't a carry profile — it's a disciplined, selective role player whose value is in risk management. The honest summary is that he's an aggressor by precision rather than by volume: he doesn't open many rounds, but the ones he opens, he tends to open cleanly, and he almost never dies cheaply doing it. For a structured team, that restraint is worth more than a busier, sloppier entry would be.",
+     "notable": [
+      {
+       "label": "Mirage opening success%",
+       "oldRank": 1,
+       "metric": "openingSuccess",
+       "map": "Mirage"
+      },
+      {
+       "label": "Opening deaths per round",
+       "oldRank": 2,
+       "metric": "openingDeathsRound",
+       "map": null
+      },
+      {
+       "label": "Overpass win% after opening",
+       "oldRank": 1,
+       "metric": "winAfterOpening",
+       "map": "Overpass"
+      },
+      {
+       "label": "Overpass traded deaths%",
+       "oldRank": 1,
+       "metric": "tradedDeaths",
+       "map": "Overpass"
+      },
+      {
+       "label": "Nuke assists per round",
+       "oldRank": 2,
+       "metric": "assistsRound",
+       "map": "Nuke"
+      },
+      {
+       "label": "Ancient assists per round",
+       "oldRank": 2,
+       "metric": "assistsRound",
+       "map": "Ancient"
+      },
+      {
+       "label": "Inferno HS%",
+       "oldRank": 2,
+       "metric": "hs",
+       "map": "Inferno"
+      },
+      {
+       "label": "Mirage time alive per round",
+       "oldRank": 2,
+       "metric": "timeAliveRound",
+       "map": "Mirage"
+      }
+     ],
+     "bestPistol": 18,
+     "endRank": 15054,
+     "peak": 16746
+    },
+    "kiemon": {
+     "title": null,
+     "summary": "This rests on a small sample (about 11 games), so read it as an early sketch, not a verdict — but it's the most coherent of the low-sample profiles and the most encouraging. Over those games he grades as a near-average (0.93) sniper-utility hybrid: he'd rank at or near the top in sniper-kill share and utility damage if the sample held, an unusual combination of AWP threat and grenade contribution rather than a one-note role. The map splits are single-game spikes and mean little, but the 11-game aggregate genuinely points somewhere. Worth more minutes to confirm.",
+     "notable": [
+      {
+       "label": "Sniper kills%",
+       "oldRank": 1,
+       "metric": "sniperKillsPct",
+       "map": null
+      },
+      {
+       "label": "Sniper kills per round",
+       "oldRank": 2,
+       "metric": "sniperKillsRound",
+       "map": null
+      },
+      {
+       "label": "Survival rate",
+       "oldRank": 1,
+       "metric": "survivalRate",
+       "map": null
+      },
+      {
+       "label": "Ancient DPR",
+       "oldRank": 1,
+       "metric": "dpr",
+       "map": "Ancient"
+      },
+      {
+       "label": "Overpass utility damage per game",
+       "oldRank": 1,
+       "metric": "utilDamageGame",
+       "map": "Overpass"
+      },
+      {
+       "label": "Overpass utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": "Overpass"
+      },
+      {
+       "label": "Inferno utility damage per game",
+       "oldRank": 1,
+       "metric": "utilDamageGame",
+       "map": "Inferno"
+      },
+      {
+       "label": "Inferno utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": "Inferno"
+      }
+     ],
+     "bestPistol": 6,
+     "endRank": 18034,
+     "peak": 18596
+    },
+    "nitaszek": {
+     "title": null,
+     "summary": "This rests on the thinnest sample of the group (about 9 games), so it's a sketch and the verdict is modest — but there's a real thread. Over those games he grades as the most active participant in the trade game and a heavy utility user: a support-leaning profile built on trading and grenades rather than fragging. His overall rating sits below replacement so far, so this is a support sketch rather than a breakout, but the trading-and-utility identity is at least consistent across his fragments. Give it time before drawing conclusions either way.",
+     "notable": [
+      {
+       "label": "Utility kills per 100 rounds",
+       "oldRank": 1,
+       "metric": "utilKills100",
+       "map": null
+      },
+      {
+       "label": "Saves per round loss",
+       "oldRank": 2,
+       "metric": "savesPerLoss",
+       "map": null
+      },
+      {
+       "label": "Sniper kills%",
+       "oldRank": 2,
+       "metric": "sniperKillsPct",
+       "map": null
+      },
+      {
+       "label": "Overpass support rounds%",
+       "oldRank": 1,
+       "metric": "supportRounds",
+       "map": "Overpass"
+      },
+      {
+       "label": "Inferno HS%",
+       "oldRank": 1,
+       "metric": "hs",
+       "map": "Inferno"
+      },
+      {
+       "label": "Dust II sniper kills per round",
+       "oldRank": 1,
+       "metric": "sniperKillsRound",
+       "map": "Dust II"
+      },
+      {
+       "label": "Ancient support rounds",
+       "oldRank": 2,
+       "metric": "supportRounds",
+       "map": "Ancient"
+      },
+      {
+       "label": "Inferno opening success%",
+       "oldRank": 1,
+       "metric": "openingSuccess",
+       "map": "Inferno"
+      }
+     ],
+     "bestPistol": 1,
+     "endRank": 14392,
+     "peak": 18800
+    },
+    "winiar": {
+     "bestPistol": 1,
+     "endRank": null,
+     "peak": null
+    },
+    "szymon": {
+     "bestPistol": 1,
+     "endRank": 22552,
+     "peak": 23697
+    },
+    "piorun": {
+     "bestPistol": 0,
+     "endRank": 10113,
+     "peak": 10791
+    }
+   }
+  },
+  "S5": {
+   "radarMin": 30,
+   "boostersMin": 25,
+   "players": {
+    "remo": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 57
+    },
+    "nefik": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 48
+    },
+    "badum": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 19
+    },
+    "vulpes": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 30
+    },
+    "krakers": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 17
+    },
+    "ołmi": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 20
+    },
+    "torrek": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 7
+    },
+    "kapi": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 16
+    },
+    "jano": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 4
+    },
+    "nitaszek": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 1
+    },
+    "tytan": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 2
+    },
+    "stachu": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 2
+    },
+    "marcinek": {
+     "endRank": null,
+     "peak": null,
+     "bestPistol": 0
+    }
+   },
+   "pistolHandUpTo": 940
+  }
+ },
+ "reelTitles": [
+  "The Silent Lurker",
+  "Eco Round Hero",
+  "The Flashbang Artist",
+  "Mr. Half-Buy",
+  "The Rotator",
+  "The Last Anchor",
+  "Pistol Round Specialist",
+  "The Smoke Criminal",
+  "Molotov Merchant",
+  "Clutch or Kick",
+  "The Spray Transfer",
+  "Bomb Carrier of the Year",
+  "The Ninja Defuse",
+  "The Force-Buy Believer",
+  "Lord of the Long Corner"
+ ],
+ "titleRarity": {
+  "One-Man Army": "gold",
+  "The Ceiling": "gold",
+  "The Win Condition": "gold",
+  "The Benchmark": "covert",
+  "The Duelist": "covert",
+  "The Lone Wolf": "covert",
+  "The Firestarter": "covert",
+  "The Precision Instrument": "covert",
+  "The Ninja Defuse": "covert",
+  "The Winning Habit": "classified",
+  "Two Weapons, One Level": "classified",
+  "The Battering Ram": "classified",
+  "The Second Gun": "classified",
+  "The Multitool": "classified",
+  "The Space Maker": "classified",
+  "Clutch or Kick": "classified",
+  "Lord of the Long Corner": "classified",
+  "The Silent Lurker": "classified",
+  "The Quiet Second": "restricted",
+  "The Sacrifice Play": "restricted",
+  "The Price of Entry": "restricted",
+  "Mr. Dependable": "restricted",
+  "The Careful Sniper": "restricted",
+  "The Careful Aggressor": "restricted",
+  "The Paradox": "restricted",
+  "Pistol Round Specialist": "restricted",
+  "The Flashbang Artist": "restricted",
+  "Eco Round Hero": "restricted",
+  "The Smoke Criminal": "restricted",
+  "Molotov Merchant": "restricted",
+  "Cleanup Crew": "milspec",
+  "The Softening Agent": "milspec",
+  "Feast or Nap": "milspec",
+  "The Rotator": "milspec",
+  "The Last Anchor": "milspec",
+  "The Spray Transfer": "milspec",
+  "The Force-Buy Believer": "industrial",
+  "Mr. Half-Buy": "consumer",
+  "Bomb Carrier of the Year": "consumer",
+  "The First Pick": "classified",
+  "Hard to Kill": "classified",
+  "Off the Grid": "classified",
+  "The Headhunter": "covert",
+  "The Unsung": "classified",
+  "The Point Man": "classified",
+  "The Middle Child": "restricted",
+  "The Sure Thing": "classified",
+  "Ice in the Veins": "covert",
+  "The Tripwire": "classified",
+  "Right Behind You": "classified",
+  "The Grenadier": "classified",
+  "The Fourth Wall": "classified"
+ }
+}
